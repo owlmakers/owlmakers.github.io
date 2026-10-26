@@ -66,6 +66,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   </ul>
   <h3>4-2. Owlmakers usage counts</h3>
   <p>To check that the App is working normally, it sends <strong>anonymous usage counts to the Developer's server</strong> (<code>api.owlmakers.com</code>, HTTPS). This is turned on only in the released (production) version.</p>
+  <p>Installation identifier — A random value generated once on first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where device auto-backup is enabled it may be restored when you reinstall.</p>
   <ul>
     <li>What is sent: app name, version and display language; the same kinds of screen navigation, button use and job-outcome codes as in 4-1; a signal that the App is in use; and a <strong>random value generated on each launch</strong> (it is not stored, so it does not identify you or your device).</li>
     <li>The server records only the <strong>country, region and city names</strong> derived from the connection route. It <strong>does not store your IP address</strong>, and the App neither sends nor receives location coordinates.</li>
