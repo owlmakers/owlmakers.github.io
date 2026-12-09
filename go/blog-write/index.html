@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>블로그 앱 글쓰기 열기</title>
+<style>body{font-family:-apple-system,sans-serif;margin:0;padding:48px 24px;text-align:center;color:#111}
+a.btn{display:block;margin:28px auto 12px;max-width:320px;padding:18px;border-radius:12px;background:#03c75a;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
+p{color:#555;font-size:15px;line-height:1.6}</style></head>
+<body>
+<h2>네이버 블로그 앱 글쓰기</h2>
+<a class="btn" id="go" href="#">블로그 앱 열기</a>
+<p>열리면 위쪽 <b>«저장 N»</b> → 맨 위 글 → <b>«발행»</b></p>
+<script>
+// 네이버 모바일 블로그 웹이 쓰는 앱 실행 형식(naverblog2://postform, 패키지 com.nhn.android.blog) — 2026-12-09 m.blog.naver.com 코드에서 확인
+var q="blogId=ldhzone&domainId=ldhzone&version=6";
+var ua=navigator.userAgent;
+var url=/Android/i.test(ua)
+ ? "intent://postform?"+q+"#Intent;scheme=naverblog2;package=com.nhn.android.blog;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end"
+ : "naverblog2://postform?"+q;
+document.getElementById("go").href=url;
+setTimeout(function(){location.href=url},300);
+</script>
+</body></html>
