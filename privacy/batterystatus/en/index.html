@@ -24,7 +24,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <p>Last updated: 2026-11-19</p>
 <h2>1. Summary</h2>
 <p><strong>Battery Status has no account and no sign-in.</strong> Your charge history and settings are stored <strong>only on your device</strong>, and the developer cannot see them.
-The app sends data outside the device in only four ways, all described below: <strong>ads</strong>, <strong>Google Analytics for Firebase anonymous usage statistics</strong>, <strong>our own anonymous usage statistics</strong>, and <strong>push notification topic subscription</strong>. The app does not use location permission.</p>
+The app sends data outside the device in only five ways, all described below: <strong>ads</strong>, <strong>Google Analytics for Firebase anonymous usage statistics</strong>, <strong>our own anonymous usage statistics</strong>, <strong>push notification topic subscription</strong>, and <strong>crash reports (Firebase Crashlytics)</strong>. The app does not use location permission.</p>
 <h2>2. Stored only on your device (not sent anywhere)</h2>
 <table>
 <thead>
@@ -83,6 +83,9 @@ If Google's automatic backup is turned on for your device, app data may be inclu
 <p>We use Google Analytics for Firebase to count anonymously which screens and features are used. The same screen and element names and result codes as in 5-2 are passed, and Firebase may also collect basic analytics information such as an app instance ID. Charge values, location, name and email are not sent. Google's processing: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
 <h3>5-4. Push notification topics (Firebase Cloud Messaging)</h3>
 <p>The app subscribes to two topics in Firebase Cloud Messaging: the <strong>app name</strong> and the <strong>display language</strong>. The notification token is issued by FCM and is not uploaded to the developer's server. To receive notifications you must allow the system notification permission; if you refuse, the charge monitoring features still work.</p>
+<h3>Crash reports (Firebase Crashlytics)</h3>
+<p>When the app crashes or hits an error, it sends a crash report to Google's Firebase Crashlytics so that we can find and fix the cause. A report contains the error trace (the code location where it failed), device model, OS version, app version, device state (free memory and storage, screen orientation), the time, and a random identifier created per installation (Crashlytics installation UUID). It contains no information that identifies you, such as your name, email, phone number, location, photos or anything you entered; it is used only to fix errors (never for advertising) and is not shared with other companies. Reports are sent only from release builds, and Google keeps them for 90 days before deleting them. Google's privacy information: https://firebase.google.com/support/privacy</p>
+
 <h2>6. Permissions</h2>
 <table>
 <thead>
