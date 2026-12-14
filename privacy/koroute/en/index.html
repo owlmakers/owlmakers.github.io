@@ -15,15 +15,16 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <body>
 <h1>Privacy Policy — Koroute</h1>
 <p><a href="../">한국어</a></p>
-<p><strong>Last updated: December 13, 2026</strong></p>
+<p><strong>Last updated: December 14, 2026</strong></p>
 <p>Owlmakers ("the developer") takes the privacy of people who use Koroute ("the app") seriously. This policy explains how information is handled. The Korean version has the same content.</p>
 <h2>1. At a glance</h2>
 <ul>
-<li><strong>Your exact location (coordinates) is used only on your phone and is never sent to the developer's server.</strong> What goes to the server is a number such as the forecast-area number (a cell of about 5 km) used to fetch weather, not coordinates (section 4).</li>
-<li>There is no sign-in and no account. Your trip records (lodging, remembered places, plans) are stored only on your phone.</li>
-<li>For ads, usage statistics and crash reports the app uses third-party services such as Google and Unity (sections 5 to 7).</li>
+<li><strong>Your exact location (coordinates) is used only on your phone and is never sent to the developer's server.</strong> What goes to the server is a number such as the forecast-area number (a cell of about 5 km) used to fetch weather, not coordinates (section 4). Records you choose to keep in your own account after signing in are the exception and are described separately in section 5.</li>
+<li>Signing in is <strong>optional</strong>. If you do not sign in, your trip records (lodging, remembered places, plans) are stored only on your phone and every feature works as usual.</li>
+<li>If you sign in, your trip records (including records that contain locations) are kept in your account so you can recover them after changing or losing your phone. We ask for your consent to use location information when you sign in, and you can sign out or delete the account inside the app (section 5).</li>
+<li>For ads, usage statistics and crash reports the app uses third-party services such as Google and Unity (sections 6 to 8).</li>
 </ul>
-<h2>2. Information stored only on your phone (not sent to the developer)</h2>
+<h2>2. Information stored on your phone (not sent to the developer's server <code>api.owlmakers.com</code>)</h2>
 <table>
 <thead>
 <tr>
@@ -54,7 +55,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </tr>
 </tbody>
 </table>
-<p>Deleting the app deletes this information. A backup file you create with "Back up to file" stays in your phone's file storage until you delete or move it yourself.</p>
+<p>Deleting the app deletes this information. If you are signed in, your trip records are also kept in your account as described in section 5. A backup file you create with "Back up to file" stays in your phone's file storage until you delete or move it yourself.</p>
 <h2>3. Permissions and why</h2>
 <table>
 <thead>
@@ -72,7 +73,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </tr>
 <tr>
 <td>Camera</td>
-<td>Reading Korean text on signs and menus, attaching a photo to a remembered place. Reading and translating text happens on the phone and the photo is not sent to a server</td>
+<td>Reading Korean text on signs and menus, attaching a photo to a remembered place. Reading and translating text happens on the phone and the photo is not sent to a server (only photos you choose after turning on "Upload photos too" are kept in your account, see section 5)</td>
 <td>Only photo translation and photo attaching stop</td>
 </tr>
 <tr>
@@ -145,9 +146,67 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </table>
 <ul>
 <li>These requests carry no account or device identifier (advertising ID, device number), and the developer's server is built not to store connecting IP addresses.</li>
-<li>Your lodging, remembered places, photos, plans and exact location are not sent. When the app opens a map app (Naver Map, KakaoMap and others) it passes only the destination name or coordinates; the map app finds your current position by itself.</li>
+<li>Your lodging, remembered places, photos, plans and exact location are not sent to this server (records of people who sign in go only to the account storage in section 5). When the app opens a map app (Naver Map, KakaoMap and others) it passes only the destination name or coordinates; the map app finds your current position by itself.</li>
 </ul>
-<h2>5. Usage statistics (Google Analytics for Firebase and the developer's own usage counter)</h2>
+<h2>5. Signing in and account storage (optional)</h2>
+<p>Every feature works without signing in. This section applies only to people who sign in. Only people aged 14 or older can sign in.</p>
+<ul>
+<li><strong>Sign-in method</strong>: a Google account (Firebase Authentication). Google shows the sign-in window; the app and the developer never receive your password. Apple sign-in will be added to this section when it is offered in the iPhone version.</li>
+<li><strong>What we receive when you sign in</strong>: your email address, your account's unique number (user ID) and the sign-in method. During sign-in Google may also pass your name and profile picture, but the app does not use or separately store them (they may remain in the Firebase authentication record).</li>
+<li><strong>What is kept in your account</strong> (everything right after sign-in, then whenever something changes):</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trips</td>
+<td>Name, dates, legs, cities, interests, data-plan note, and the mark that you have seen the Korean etiquette sheet</td>
+</tr>
+<tr>
+<td>Lodging</td>
+<td>Name, address in Korean, <strong>location</strong>, check-in and check-out times</td>
+</tr>
+<tr>
+<td>Remembered places</td>
+<td>Name, address, <strong>location</strong>, the time taken</td>
+</tr>
+<tr>
+<td>Walked routes</td>
+<td><strong>Location</strong> and time</td>
+</tr>
+<tr>
+<td>Plans, wish list, checklist ticks, my flights, route choices from the airport, collected stamps</td>
+<td>Values you entered or chose in the app</td>
+</tr>
+<tr>
+<td>Tickets and bookings</td>
+<td>Category, file name and size, and the file itself (up to 10 MB per file; larger files stay only on your phone)</td>
+</tr>
+<tr>
+<td>Companions</td>
+<td>Only the companion room number and your person number</td>
+</tr>
+<tr>
+<td>Photos</td>
+<td><strong>Only photos you choose after turning on "Upload photos too"</strong> (reduced to 2,048 points on the long side, up to 1,000 photos per account)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>What is not kept in your account</strong>: companions' keys and nicknames (so the server cannot read them), contact details and notes for a lodging (host phone, door code and the like), recently used phrases, the last transit-card balance, searches, app settings, downloaded guide and weather data, advertising IDs and device numbers, and the travel stage you picked by hand.</li>
+<li><strong>Consent to use location information</strong>: because records containing locations are kept in your account, we ask for your consent to the location-information terms and to collection of personal location information when you sign in, and you cannot sign in without it. To withdraw consent, sign out or delete the account. This storage is kept separate from the number-only requests in section 4, and those requests carry no account even after you sign in.</li>
+<li><strong>Who processes it and where</strong>: handling of this information is entrusted to Google LLC: Firebase Authentication (sign-in), Cloud Firestore (record rows) and Cloud Storage for Firebase (photos and ticket files). Records and files are kept in the Seoul region (asia-northeast3); sign-in is processed by Google in the United States and elsewhere (section 11). Security rules let only the phone signed in to your own account read and write your records. The developer does not use your stored records for ads, statistics or sharing with third parties, and does not open them except when needed to answer your enquiry or respond to an incident.</li>
+<li><strong>Connected phones</strong>: the "Connected phones" list on the account screen shows the name (maker and model) of each phone that has stored to this account and the time of its last storing. The only value that tells phones apart is a random number the app creates at sign-in. If you lose a phone, press "Remove" on it from another phone: the lost phone is signed out the next time it reaches the internet and erases the records inside the app (photos in the phone's gallery stay).</li>
+<li><strong>Signing out</strong>: "Sign out and keep" leaves this phone's records as they are and only disconnects the account; the records stored in the account remain, and signing in again picks them up. "Also erase from this phone" erases this phone's records (trips, tickets, companion data, photos) too.</li>
+<li><strong>Retention</strong>: while the account exists. If there is no sign-in or backup for 2 years, we email the account address 30 days before and then delete the account and its stored records (signing in in the meantime cancels it).</li>
+<li><strong>Deleting the account</strong>: you can do it yourself on the app's account screen, "Delete account — erase all records on our server". After one more identity check, the records, photos, ticket files and connected-phone list stored in the account, and the sign-in account itself, are erased immediately and cannot be restored. Records on this phone stay. If you have already removed the app, request deletion at the web account-deletion address (<code>https://koroute.owlmakers.com/account/</code>) or by email in section 15. Copies that Google keeps for disaster recovery are erased after a period under Google's retention policy; the developer keeps no separate backup copy.</li>
+</ul>
+<h2>6. Usage statistics (Google Analytics for Firebase and the developer's own usage counter)</h2>
 <p>The app collects anonymous usage statistics to improve the service.</p>
 <ul>
 <li><strong>What is collected</strong>: which screens were opened and which buttons were pressed, whether an action succeeded, app version, display language, a random <strong>installation identifier</strong> created once at first launch and stored on the phone, a random per-launch session value, and device information such as model, OS version, whether it is an emulator and where it was installed from. The installation identifier is not linked to your name, account or device serial number and disappears when you clear the app's data.</li>
@@ -156,7 +215,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <li>Google Analytics data is collected and processed by Google: https://policies.google.com/privacy</li>
 <li>In the European Economic Area, the United Kingdom and Switzerland the phone's standard consent dialog is shown at first launch, and nothing used for statistics or personalized ads is sent before you agree. You can change it in Settings, "Choose privacy consent again".</li>
 </ul>
-<h2>6. Advertising — Unity LevelPlay and Google AdMob</h2>
+<h2>7. Advertising — Unity LevelPlay and Google AdMob</h2>
 <p>To keep the app free it shows ads (banner and interstitial). Ads are loaded through the ad mediation service Unity LevelPlay (ironSource, Unity Technologies) and Google AdMob. Urgent screens (Way back, Show card, Ask for help, screens shown while offline and similar) have no ads.</p>
 <ul>
 <li>The ad SDKs may collect the <strong>advertising ID, IP address, device information, ad interactions and information about apps installed on the device</strong> for serving ads and preventing fraudulent impressions, and may pass them to ad mediation and network providers (Unity Technologies, Google and others). The app itself does not read the list of installed apps. It does check, only on the device and without sending the result anywhere, whether a specific Korean app mentioned in a guide (for example Naver Map) is installed.</li>
@@ -164,38 +223,39 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <li>Google ad data processing: https://policies.google.com/technologies/ads · Unity privacy policy: https://unity.com/legal/privacy-policy</li>
 <li>For ad personalization, reset or delete the advertising ID or turn off personalized ads under Settings → Google → Ads on your device.</li>
 </ul>
-<h2>7. Crash reports and performance (Firebase Crashlytics, Performance), remote settings, genuine-app check</h2>
+<h2>8. Crash reports and performance (Firebase Crashlytics, Performance), remote settings, genuine-app check</h2>
 <ul>
 <li><strong>Crash reports (Firebase Crashlytics)</strong>: when the app crashes or hits an error, it sends a crash report to Google so that we can find and fix the cause. A report contains the error trace (the code location where it failed), device model, OS version, app version, device state (free memory and storage, screen orientation), the time, and a random identifier created per installation (Crashlytics installation UUID). It contains no information that identifies you such as name, email, phone number, location, photos or anything you entered; it is used only to fix errors and is not shared with other companies. Google keeps reports for 90 days and then deletes them. https://firebase.google.com/support/privacy</li>
 <li><strong>Performance (Firebase Performance)</strong>: app start and screen response times are sent to Google. No personally identifying values are included.</li>
 <li><strong>Remote settings (Firebase Remote Config)</strong>: values such as forced update and ad switches are fetched from Google.</li>
 <li><strong>Genuine-app check (Firebase App Check, Google Play Integrity)</strong>: Google processes device and app integrity information to confirm that a request comes from the officially installed app.</li>
 </ul>
-<h2>8. Notifications and push (Firebase Cloud Messaging)</h2>
+<h2>9. Notifications and push (Firebase Cloud Messaging)</h2>
 <ul>
 <li><strong>On-device notices</strong>: trip reminders are scheduled and shown on the phone; nothing goes to the developer's server.</li>
 <li><strong>Push</strong>: to receive weather, flight and news notices the app uses Google's Firebase Cloud Messaging (FCM). FCM creates an identifier for this installation (registration token and Firebase installation ID), and the app asks Google to subscribe to topics such as "app name" and "display language". Google processes the identifier and topics; the app does not send or store the token on the developer's server.</li>
 <li>The notification permission (Android 13 and later) is asked with the system dialog, and every feature works without it.</li>
 </ul>
-<h2>9. Third-party features for translation and voice</h2>
+<h2>10. Third-party features for translation and voice</h2>
 <ul>
 <li><strong>Photo text translation</strong>: reading text (Google ML Kit) and translating happen on the phone. The language data used for translation is downloaded from Google when you tap "Download", and the app talks to Google's servers then. A "Translation by Google" mark is shown next to results.</li>
 <li><strong>Read aloud in Korean</strong>: uses your phone's text-to-speech.</li>
 <li><strong>Internet connection check</strong>: to tell you the connection state, the app sends one empty request to the connectivity-check address that phone makers use (<code>connectivitycheck.gstatic.com</code>, Google). Google's server can see your IP address; the app attaches no values.</li>
 <li><strong>Sharing a show-card link</strong>: created only when you tap "Share link". The card sentence is kept after the <code>#</code> in the address, so it is not sent to the developer's server (only the recipient's browser reads it).</li>
 </ul>
-<h2>10. Transfer abroad</h2>
-<p>Third-party services above, including Google (United States and others) and Unity Technologies, may process data on servers abroad. The items are the advertising ID, device information, usage statistics, crash reports and push identifiers, transferred while you use the app. Retention and handling follow each provider's policy. If you do not want this, uninstall the app or decline the statistics and ad consent where it is offered.</p>
-<h2>11. Children under 14</h2>
-<p>The app is not directed to children under 14 and does not knowingly collect their personal information.</p>
-<h2>12. Your rights and deletion</h2>
+<h2>11. Transfer abroad</h2>
+<p>Third-party services above, including Google (United States and others) and Unity Technologies, may process data on servers abroad. The items are the advertising ID, device information, usage statistics, crash reports and push identifiers, transferred while you use the app. If you sign in, Google also processes the sign-in (email address and user ID) in the United States and elsewhere, at the time you sign in. The trip records and files you keep in your account are stored in the Seoul region (section 5). Retention and handling follow each provider's policy. If you do not want this, uninstall the app or decline the statistics and ad consent where it is offered.</p>
+<h2>12. Children under 14</h2>
+<p>The app is not directed to children under 14 and does not knowingly collect their personal information. Only people aged 14 or older can sign in; the app does not ask your age but states this on screen.</p>
+<h2>13. Your rights and deletion</h2>
 <ul>
-<li>The developer holds no name, contact or account information, so there is nothing on the developer's server to look up and delete for you. Information on your phone is removed by clearing the app's data or uninstalling the app.</li>
-<li>For access, correction, deletion or restriction requests, or any question, email the address below. We answer within 30 days.</li>
+<li>If you have not signed in, the developer holds no name, contact or account information, so there is nothing on the developer's server to look up and delete for you. Information on your phone is removed by clearing the app's data or uninstalling the app.</li>
+<li>If you have signed in, you can act inside the app: <strong>access and correction</strong> = view and edit the stored records on the account screen and the app's screens, and changes are reflected in the account; <strong>deletion</strong> = "Delete account" on the account screen (section 5); <strong>stopping processing (withdrawing consent)</strong> = sign out, or "Also erase from this phone"; <strong>tidying a lost phone</strong> = "Remove" in "Connected phones".</li>
+<li>After you have removed the app, you can request deletion at the web account-deletion address (<code>https://koroute.owlmakers.com/account/</code>) or at the email below. For any other access, correction, deletion or restriction request, or any question, email the address below. We answer within 30 days.</li>
 </ul>
-<h2>13. Changes</h2>
-<p>Features that add what the app handles, such as account sign-in, seeing companions' locations or sending a message to the maker, will first be added to this policy with a new "last updated" date before they are released. Changes are announced on this page.</p>
-<h2>14. Contact</h2>
+<h2>14. Changes</h2>
+<p>Features that add what the app handles, such as seeing companions' locations or sending a message to the maker, will first be added to this policy with a new "last updated" date before they are released. Changes are announced on this page. December 14, 2026: added optional sign-in and account storage (section 5).</p>
+<h2>15. Contact</h2>
 <ul>
 <li>Privacy contact: Owlmakers · support@owlmakers.com</li>
 </ul>
