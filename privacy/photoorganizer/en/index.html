@@ -42,15 +42,20 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   </ul>
 
   <h2>2. Data stored on your device</h2>
-  <p>The following stays <strong>on your device only</strong> and is never transmitted.</p>
+  <p>The following is stored on your device and is never sent to the developer's server.</p>
   <table>
-    <thead><tr><th>Item</th><th>Contents</th></tr></thead>
+    <thead><tr><th>Item</th><th>Contents</th><th>Android automatic backup</th></tr></thead>
     <tbody>
-      <tr><td>Cleanup stats &amp; kept items</td><td>Photo IDs marked as kept and total storage space freed on your device</td></tr>
-      <tr><td>App settings</td><td>Theme (System / Light / Dark) and display language</td></tr>
+      <tr><td>Photo records</td><td>Photo file details (file name, folder, capture time), the capture location stored in a photo (latitude and longitude), keep marks, labels and cleanup history</td><td>Not included</td></tr>
+      <tr><td>App settings</td><td>Theme (System / Light / Dark), display language, folder name format, notification settings and the like</td><td>May be included</td></tr>
     </tbody>
   </table>
-  <p>Uninstalling the app deletes this data.</p>
+  <ul>
+    <li>The photo record database is excluded from Android automatic backup and device-to-device transfer.</li>
+    <li>If Android automatic backup is on, app settings may be included in your Google account backup and may be restored when you reinstall or move to a new device.</li>
+    <li>The app's backup feature creates a file with labels, keep marks, cleanup history, file details of the related photos and settings (without latitude and longitude) in your device's Downloads folder. It is not sent to the developer.</li>
+    <li>Uninstalling the app deletes what is stored inside the app. Backup files in the Downloads folder remain, so delete them yourself.</li>
+  </ul>
 
   <h2>3. Advertising — Google AdMob</h2>
   <p>The app displays Google AdMob ads to remain free.</p>
@@ -93,7 +98,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <p>The app is not directed at children under 14 and does not knowingly collect their personal data.</p>
 
   <h2>6. Your rights</h2>
-  <p>The app has no accounts and no sign-in, so the developer holds no personal data about you. You can clear on-device data at any time by clearing app storage or uninstalling the app.</p>
+  <p>The app has no accounts and no sign-in, so the developer holds no personal data about you. You can clear on-device data at any time by clearing app storage or uninstalling the app. Delete backup files in the Downloads folder with your file manager, and remove backed-up settings from your Google account backup management.</p>
 
   <h2>7. Contact &amp; Changes</h2>
   <ul>
