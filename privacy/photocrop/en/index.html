@@ -20,14 +20,14 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </head>
 <body>
   <h1>Privacy Policy — Photo Crop - Batch &amp; Ratio</h1>
-  <p class="meta">Last updated: October 13, 2026 · <a href="../">한국어</a></p>
+  <p class="meta">Last updated: December 26, 2026 · <a href="../">한국어</a></p>
   <p>Owlmakers ("the Developer") operates "Photo Crop - Batch &amp; Ratio" ("the App"). This policy explains what the App does with your information.</p>
   <div class="callout">
     <strong>Key points</strong><br>
     · <strong>Your photos are processed only on your device.</strong> Photos, file names and photo locations are never sent to the Developer's servers or to third parties.<br>
-    · The App has <strong>no accounts, no sign-in, and the Developer runs no server for it.</strong><br>
+    · The App has <strong>no accounts and no sign-in.</strong> Usage information is sent to a server run by the Developer (section 5).<br>
     · The App does not request full storage access, camera, location, microphone or contacts permissions. It only reads the photos you choose in the Android photo picker.<br>
-    · The App uses ads (Google AdMob) and anonymous usage statistics (Google Analytics for Firebase). Photo content and file names are not part of them.<br>
+    · The App uses ads (Google AdMob) and anonymous usage statistics (Google Analytics for Firebase and the developer's own server). Photo content and file names are not part of them.<br>
   </div>
   <h2>1. Photos — they never leave your device</h2>
   <ul>
@@ -63,8 +63,17 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
     <li><strong>Not collected</strong> — photos, file names, photo addresses, photo locations, or personally identifying information such as name, email or phone number.</li>
     <li><strong>Processor</strong> — Google collects and processes the data. The Developer only views aggregated statistics in which individuals cannot be identified. Google's policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
   </ul>
-  <h2>5. Developer servers</h2>
-  <p>The App sends no information to any server operated by the Developer. Because there are no accounts, the Developer holds no personal information.</p>
+  <h2>5. Developer server (Owl Pulse)</h2>
+<p>To check that the app works properly, it sends usage information to a server operated by the developer (Owl Pulse, <code>https://api.owlmakers.com/v1/pulse</code>, HTTPS). This is turned on only in release builds.</p>
+<ul>
+  <li><strong>What is sent</strong>: app package name, app name, version and display language; a random session ID newly created at each launch; the install identifier below; basic device information (manufacturer, model, Android version (API level), whether it is an emulator, the store it was installed from); and events (screen changes, button tap codes, number of photos picked, chosen ratio, result counts and output format, ad shown/clicked, session start and end, a periodic signal that the app is in use).</li>
+  <li><strong>Install identifier</strong>: a random value created once at the first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where auto-backup is enabled it may be restored when you reinstall.</li>
+  <li><strong>Approximate location</strong>: from the connection IP address the server derives only the names of the country, region and city for statistics. It does not store IP addresses or latitude/longitude.</li>
+  <li><strong>What is not sent</strong>: the advertising ID, phone number, ANDROID_ID, your photos, file names or addresses, or photo locations.</li>
+  <li>The server keeps this data for 1 year and does not provide it to third parties.</li>
+</ul>
+<p>There are no accounts, and your photo files are never sent to the developer's server.</p>
+
   <h2>6. Permissions</h2>
   <p>The App does <strong>not</strong> request full storage read/write, camera, location, microphone, contacts or account permissions. Photos are read only from the system photo picker (Android 13+) or file picker (Android 12 and below) after you choose them.</p>
   <p>Internet access, network state and advertising ID access are needed by the ad and analytics SDKs; they do not let the App read your photos or files.</p>

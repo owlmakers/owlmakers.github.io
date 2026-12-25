@@ -22,10 +22,10 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <body>
   <h1>AppRotate Privacy Policy — Owlmakers</h1>
   <p class="meta">Effective: 15 September 2026 (revised 25 November 2026 — selected app package statistics added) · Publisher: Owlmakers · <a href="../">한국어</a></p>
-  <p>Last updated: 2026-11-25</p>
+  <p>Last updated: December 26, 2026</p>
   <h2>1. Summary</h2>
   <p><strong>AppRotate has no account and no sign-in.</strong> The app does not run a server for user accounts, and everything you configure in it — the apps you pick, their order, the interval, the automation options — is stored <strong>on your device</strong>.</p>
-  <p>The only things the app sends out are <strong>ads</strong>, <strong>anonymous usage statistics</strong>, <strong>our own usage statistics</strong>, and <strong>crash reports</strong>, including the <strong>package names of apps you select</strong> during rotation, set, or app-list actions, all described below.</p>
+  <p>The only things the app sends out are <strong>ads</strong>, <strong>anonymous usage statistics</strong>, <strong>our own usage statistics</strong>, <strong>crash reports</strong>, and a <strong>push notification subscription</strong> for developer announcements (Firebase Cloud Messaging, described below). Usage statistics include the <strong>names and package names of apps you select</strong> during rotation, set, or app-list actions, all described below.</p>
   <h2>2. Stored on your device</h2>
   <table>
 <tr><th>Item</th><th>Why</th></tr>
@@ -36,6 +36,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <h2>3. List of installed apps</h2>
   <p>So that you can choose which apps to rotate, the app queries the <strong>list of apps that appear in your launcher</strong>. The full list of unselected installed apps is used only to show you the choices on the device and is <strong>never transmitted</strong>. Only the <strong>package names of the apps you select</strong> for rotation, sets, or app-list edits are sent as anonymous usage statistics as described in sections 5 and 5b.</p>
   <h2>4. Ads (Google AdMob)</h2>
+  <p>Ads are served through Unity LevelPlay mediation, together with the SDKs of the connected ad networks (such as Unity Ads). To serve ads and prevent fraud, these SDKs may collect the advertising ID, IP address, device information, ad interactions and information about apps installed on the device, and share them with ad providers (such as Unity Technologies). The app itself does not read your list of installed apps. Unity privacy policy: https://unity.com/legal/privacy-policy</p>
   <p>The app is free and shows Google AdMob ads. To serve them, Google may collect your <strong>advertising ID (a device identifier) and coarse device information</strong>.</p>
   <ul><li>Google&#x27;s practices: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li><li>Users in the European Economic Area and the UK are shown a consent request on first launch,</li></ul>
   <p>and the choice can be changed again from the app&#x27;s settings.</p>
@@ -49,6 +50,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <p>To check that the app is working in real use, the developer sends <strong>anonymous usage statistics
   (including country and region)</strong> to its own server (<code>api.owlmakers.com</code>, over HTTPS).</p>
   <p>Installation identifier — A random value generated once on first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where device auto-backup is enabled it may be restored when you reinstall.</p>
+  <p>Device information — the manufacturer, model, Android version (API level), whether the device is an emulator and which store installed the app are sent as well. The advertising ID, phone number, ANDROID_ID, and anything you type, your files or photos are not sent.</p>
   <ul>
     <li>What is sent: app name, version and display language; screen views and button tap types; the same action and selected app package name statistics as section 5; an "in use" signal; and a <strong>random value created fresh on every launch</strong>
       (never stored, so it identifies neither you nor your device).</li>

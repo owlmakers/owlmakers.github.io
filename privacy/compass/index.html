@@ -22,7 +22,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <h1>개인정보처리방침 — 나침반</h1>
   <p class="meta"><a href="./en/">English</a></p>
 
-<p><strong>최종 수정일: 2026년 11월 10일</strong></p>
+<p><strong>최종 수정일: 2026년 12월 26일</strong></p>
 <p>Owlmakers(이하 "개발자")는 나침반(이하 "본 앱")을 이용하는 사용자의 개인정보를 중요하게 생각하며,
 아래와 같이 처리 방침을 안내합니다.</p>
 <h2>1. 센서와 위치 — 위치는 묻지도, 보내지도 않습니다</h2>
@@ -77,12 +77,20 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <h2>4. 이용 통계 (Google Analytics for Firebase 및 자체 현황 집계)</h2>
 <p>본 앱은 서비스 개선과 안정성 확보를 위해 <strong>Google Analytics for Firebase</strong> 와 개발자의 이용 현황 집계 서버를 사용해 익명 이용 통계를 수집합니다.</p>
 <ul>
-<li><strong>수집 항목</strong> — 어떤 화면을 열었는지, 어떤 버튼을 눌렀는지, 저장·삭제·백업 같은 작업이 성공했는지 같은 <strong>익명 앱 이용 기록</strong>, 앱 버전, 표시 언어, 설치본마다 부여되는 <strong>앱 인스턴스 ID</strong>와 실행마다 무작위로 부여되는 <strong>세션 ID</strong>, 광고가 표시된 형식과 위치 이름.
-  이용 현황 서버에는 통신 과정에서 접속 경로(IP 주소)가 전달되며, 개발자는 이를 <strong>국가·시도 수준의 대략적인 지역 집계</strong>에만 사용합니다.</li>
-<li><strong>설치 식별자</strong> — 앱을 설치한 뒤 처음 실행할 때 한 번 만들어 기기에 저장하는 무작위 값입니다. 같은 설치를 며칠에 걸쳐 이어서 세는 데에만 쓰며, 이름·계정·기기 고유 번호와 연결되지 않습니다. 앱을 삭제하거나 앱 데이터를 지우면 사라지고, 기기의 자동 백업이 켜져 있으면 다시 설치할 때 복원될 수 있습니다.</li>
+<li><strong>수집 항목</strong> — 어떤 화면을 열었는지, 어떤 버튼을 눌렀는지, 저장·삭제·백업 같은 작업이 성공했는지 같은 <strong>익명 앱 이용 기록</strong>, 앱 버전, 표시 언어, 설치본마다 부여되는 <strong>앱 인스턴스 ID</strong>와 실행마다 무작위로 부여되는 <strong>세션 ID</strong>, 광고가 표시된 형식과 위치 이름.</li>
 <li><strong>수집하지 않는 것</strong> — 이름·이메일·전화번호 등 개인 식별 정보, 정확한 위치, <strong>방위·자기장 세기 같은 센서 값, 사용자가 붙인 방향 이름</strong> 은 일절 수집하거나 전송하지 않습니다.</li>
 <li><strong>처리 주체</strong> — Google Analytics 의 수집·처리는 Google 이 수행하며, 개발자는 개인이 식별되지 않는 <strong>집계된 통계</strong>만 열람합니다. Google 의 처리 방침: https://policies.google.com/privacy</li>
 </ul>
+<h3>자체 사용 현황 (Owl Pulse)</h3>
+<p>앱이 정상적으로 쓰이는지 확인하려고 개발자가 직접 운영하는 서버(Owl Pulse, <code>https://api.owlmakers.com/v1/pulse</code>, HTTPS)로 사용 현황을 보냅니다. 정식 출시 빌드에서만 켜집니다.</p>
+<ul>
+  <li><strong>보내는 것</strong>: 앱 패키지명·앱 이름·버전·표시 언어, 실행할 때마다 새로 만드는 무작위 세션 ID, 아래 설치 식별자, 기본 기기 정보(제조사·모델명·안드로이드 버전(API 레벨)·에뮬레이터 여부·설치 출처 스토어), 이벤트(화면 전환, 버튼 탭 코드, 저장·삭제·백업 같은 작업 결과, 광고 표시·클릭, 세션 시작·끝, 앱을 쓰는 중이라는 주기 신호).</li>
+  <li><strong>설치 식별자</strong>: 앱을 설치한 뒤 처음 실행할 때 한 번 만들어 기기에 저장하는 무작위 값입니다. 같은 설치를 며칠에 걸쳐 이어서 세는 데에만 쓰며, 이름·계정·기기 고유 번호와 연결되지 않습니다. 앱을 삭제하거나 앱 데이터를 지우면 사라지고, 자동 백업이 켜져 있는 앱에서는 다시 설치할 때 복원될 수 있습니다.</li>
+  <li><strong>대략적인 위치</strong>: 서버는 접속 IP 에서 국가·시/도·도시 이름만 뽑아 통계에 쓰며, IP 주소와 위도·경도는 저장하지 않습니다.</li>
+  <li><strong>보내지 않는 것</strong>: 광고 ID·전화번호·ANDROID_ID, 방위·기울기·자기장 세기 같은 센서 값, 사용자가 붙인 방향 이름, 위치 좌표.</li>
+  <li>서버에 보관하는 기간은 1년이며, 제3자에게 제공하지 않습니다.</li>
+</ul>
+
 <h2>5. 알림과 푸시 (Firebase Cloud Messaging)</h2>
 <p>본 앱은 두 가지 알림을 보낼 수 있습니다.</p>
 <ul>

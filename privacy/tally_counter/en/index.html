@@ -20,7 +20,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </head>
 <body>
   <h1>Privacy Policy — Tally Counter - Haptic Click</h1>
-  <p class="meta">Last updated: October 13, 2026 · <a href="../">한국어</a></p>
+  <p class="meta">Last updated: December 26, 2026 · <a href="../">한국어</a></p>
   <p>Owlmakers explains how Tally Counter - Haptic Click handles information.</p>
   <div class="callout">
     <strong>Key points</strong><br>
@@ -34,6 +34,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <h2>2. Sensors and permissions</h2>
   <p>Accelerometer samples are read only during counting you explicitly start in the foreground. There is no continuous or background sensor collection. The app uses vibration permission. It does not use camera, microphone, location, contacts or account permissions. The notification permission is used only if you allow it, for developer announcements (see "Push notifications" below). Restoration reads only the file you select. Internet, network state and advertising ID permissions support ads and analytics.</p>
   <h2>3. Ads</h2>
+  <p>Ads are served through Unity LevelPlay mediation, together with the SDKs of the connected ad networks (such as Unity Ads). To serve ads and prevent fraud, these SDKs may collect the advertising ID, IP address, device information, ad interactions and information about apps installed on the device, and share them with ad providers (such as Unity Technologies). The app itself does not read your list of installed apps. Unity privacy policy: https://unity.com/legal/privacy-policy</p>
   <p>Google AdMob ads may appear in a top banner and the exit confirmation window. The SDK may collect and share advertising and app set IDs, IP address (for approximate region), interactions and diagnostics for ads, analytics and fraud prevention. Transmission uses TLS. Count names and raw sensor samples are not provided to ads.</p>
   <p>Where required, UMP consent is handled before starting the ad SDK. Ad privacy settings allow changes when available.</p>
   <p>Google ad policy: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></p>
@@ -45,7 +46,9 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 
   <h2>4. Usage analytics</h2>
   <p>Firebase Analytics receives screen views, action names and counts for increases, decreases, goals, completion and starting shake counting. Automatic SDK data may include app instance ID, advertising ID, sessions, device and app information, and approximate region derived from IP. Count names, file paths, backup contents, raw sensor samples and precise location are not sent. Google policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-  <p>Pulse sends app, version, display language, screen, action names and counts, ad click format and activity signals to <a href="https://api.owlmakers.com/v1/pulse.">https://api.owlmakers.com/v1/pulse.</a> It uses a new temporary session ID each run rather than a permanent device ID. The server aggregates country, region and city names without retaining IP addresses or coordinates. Raw usage records are retained for one year for usage analysis. Counting remains functional when this shared monitoring server is unavailable.</p>
+  <p>Pulse sends app, version, display language, screen, action names and counts, ad click format and activity signals to <a href="https://api.owlmakers.com/v1/pulse.">https://api.owlmakers.com/v1/pulse.</a> It uses a new temporary session ID each run and no hardware identifier is sent. The server aggregates country, region and city names without retaining IP addresses or coordinates. Raw usage records are retained for one year for usage analysis. Counting remains functional when this shared monitoring server is unavailable.</p>
+  <p>Installation identifier — A random value generated once on first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where device auto-backup is enabled it may be restored when you reinstall.</p>
+  <p>Device information — the manufacturer, model, Android version (API level), whether the device is an emulator and which store installed the app are sent as well. The advertising ID, phone number, ANDROID_ID, and anything you type, your files or photos are not sent.</p>
   <h2>5. Deletion and choices</h2>
   <p>Clear app data or uninstall to remove internal data. Delete backup files from Downloads and saved result images separately; they may remain after uninstalling. Records can be deleted in the app. Reset or delete the advertising ID in your device's Google ad settings. There is no app account to delete. You do not need to send count names or backup contents when contacting support.</p>
   <h2>6. Children and changes</h2>

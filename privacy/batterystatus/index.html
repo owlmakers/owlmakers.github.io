@@ -21,10 +21,10 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <body>
 <p class="meta"><a href="./en/">English</a></p>
 <h1>개인정보처리방침 — 배터리 상태 (Battery Status)</h1>
-<p>최종 수정일: 2026-11-19</p>
+<p>최종 수정일: 2026-12-26</p>
 <h2>1. 요약</h2>
 <p><strong>배터리 상태는 계정도 로그인도 없습니다.</strong> 충전 기록·설정은 <strong>사용자의 기기 안에만</strong> 저장되며, 개발자는 그 내용을 볼 수 없습니다.
-이 앱이 외부로 보내는 것은 <strong>광고</strong>, <strong>Google Analytics for Firebase 익명 사용 통계</strong>, <strong>자체 익명 사용 통계</strong>, <strong>푸시 알림 구독</strong>, <strong>오류 보고(Firebase Crashlytics)</strong> 다섯 가지뿐이며 아래에 그대로 적습니다. 위치 권한은 쓰지 않습니다.</p>
+이 앱이 외부로 보내는 것은 <strong>광고</strong>, <strong>Google Analytics for Firebase 익명 사용 통계</strong>, <strong>자체 익명 사용 통계</strong>, <strong>푸시 알림 구독</strong>, <strong>오류 보고(Firebase Crashlytics)</strong> 다섯 가지와 그 밖의 Firebase 서비스(성능 측정·원격 설정·App Check)이며 아래에 그대로 적습니다. 위치 권한은 쓰지 않습니다.</p>
 <h2>2. 기기 안에만 저장되는 것 (외부 전송 없음)</h2>
 <table>
 <thead>
@@ -114,6 +114,12 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </tbody>
 </table>
 <p>위치·연락처·사진·마이크·카메라 권한은 쓰지 않습니다.</p>
+  <h2>자체 사용 통계(Owl Pulse)에 함께 보내는 값</h2>
+  <p>위에 적은 값 외에 다음도 함께 보냅니다: 앱 패키지명, 기본 기기 정보(제조사·모델명·안드로이드 버전·에뮬레이터 여부·설치 출처 스토어), 정품 앱 확인용 Firebase App Check 토큰. 광고 ID·전화번호·ANDROID_ID·이용자가 입력한 내용·파일·사진은 보내지 않으며, 정식(릴리스) 빌드에서만 보냅니다.</p>
+
+  <h2>그 밖의 Firebase 서비스</h2>
+  <p>Firebase Performance Monitoring(정식 빌드의 앱 시작 시간·화면 렌더 성능, 기기·OS 정보), Firebase Remote Config(앱 설정 값 내려받기), Firebase App Check(Google Play Integrity 로 정품 앱인지 확인)를 사용합니다. 이 과정에서 Google 이 설치별 식별자(Firebase 설치 ID), 기기·앱 정보, IP 주소를 처리할 수 있습니다. 처리 방침: https://firebase.google.com/support/privacy</p>
+
 <h2>7. 아동</h2>
 <p>이 앱은 아동을 대상으로 하지 않으며, 아동으로부터 개인정보를 의도적으로 수집하지 않습니다.</p>
 <h2>8. 사용자의 선택</h2>

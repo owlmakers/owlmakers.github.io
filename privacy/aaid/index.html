@@ -18,7 +18,7 @@ hr{border:0;border-top:1px solid #eee;margin:44px 0}
 </head>
 <body>
   <h1>광고 ID 확인 (AAID) 개인정보처리방침</h1>
-  <p class="meta">시행일: 2026년 9월 15일 (개정 2026년 9월 15일 — 자체 사용 통계 추가 · 2026년 9월 6일 — 분석 도구 추가) · 게시자: Owlmakers</p>
+  <p class="meta">시행일: 2026년 9월 15일 (개정 2026년 9월 15일 — 자체 사용 통계 추가 · 2026년 9월 6일 — 분석 도구 추가) · 게시자: Owlmakers · 최종 수정일: 2026-12-26</p>
 
   <p>Owlmakers(이하 "개발자")는 <strong>광고 ID 확인</strong>(이하 "본 앱")을 운영하며, 이용자의 개인정보를
   소중히 다룹니다. 본 방침은 본 앱이 어떤 정보를 처리하는지 설명합니다.</p>
@@ -38,7 +38,7 @@ hr{border:0;border-top:1px solid #eee;margin:44px 0}
   어떤 형태로도 수집·저장·전송하지 않습니다.</p>
 
   <h2>2. 앱이 사용하는 권한</h2>
-  <p>본 앱은 인터넷 권한만 사용하며, 이는 아래 3항의 광고 표시와 4-2항의 사용 통계 전송을 위한 것입니다. 위치·카메라·연락처·저장소 등
+  <p>본 앱은 인터넷 권한(아래 3항의 광고, 이용 통계, 오류 보고, 푸시 알림에 사용)과 알림 권한(개발자 공지 알림 표시)을 사용합니다. 위치·카메라·연락처·저장소 등
   다른 권한은 요청하지 않습니다.</p>
 
   <h2>3. 광고 (Unity LevelPlay)</h2>
@@ -77,6 +77,7 @@ hr{border:0;border-top:1px solid #eee;margin:44px 0}
   <p>개발자는 앱이 정상적으로 쓰이고 있는지 확인하기 위해 <strong>자체 서버로 익명 사용 통계(국가·지역 포함)</strong>를
   전송합니다(<code>api.owlmakers.com</code>, HTTPS).</p>
   <p>설치 식별자 — 앱을 설치한 뒤 처음 실행할 때 한 번 만들어 기기에 저장하는 무작위 값입니다. 같은 설치를 며칠에 걸쳐 이어서 세는 데에만 쓰며, 이름·계정·기기 고유 번호와 연결되지 않습니다. 앱을 삭제하거나 앱 데이터를 지우면 사라지고, 기기의 자동 백업이 켜져 있는 앱에서는 다시 설치할 때 복원될 수 있습니다.</p>
+  <p>기기 정보 — 제조사·모델명·안드로이드 버전(API 레벨)·에뮬레이터 여부·설치 출처 스토어를 함께 보냅니다. 광고 ID·전화번호·ANDROID_ID, 사용자가 입력한 내용·파일·사진은 보내지 않습니다.</p>
   <ul>
     <li>전송되는 것: 앱 이름·버전·표시 언어, 화면 이동과 버튼 탭 종류(4항과 같은 값), 광고를 눌렀는지 여부(광고 형식),
       앱을 쓰는 중이라는 신호, 그리고 <strong>앱을 실행할 때마다 새로 만들어지는 무작위 값</strong>(저장하지 않으므로
@@ -109,7 +110,7 @@ hr{border:0;border-top:1px solid #eee;margin:44px 0}
   <hr>
 
   <h1>Privacy Policy — AAID (Advertising ID)</h1>
-  <p class="meta">Effective: September 15, 2026 (revised September 15, 2026 — own usage statistics added) · Publisher: Owlmakers</p>
+  <p class="meta">Effective: September 15, 2026 (revised September 15, 2026 — own usage statistics added) · Publisher: Owlmakers · Last updated: December 26, 2026</p>
 
   <div class="key">
     <strong>The core promise — this app does not collect your advertising ID.</strong><br>
@@ -126,7 +127,7 @@ hr{border:0;border-top:1px solid #eee;margin:44px 0}
   stored, or transmitted.</p>
 
   <h2>2. Permissions</h2>
-  <p>The app requests internet access only, for the ads and the usage statistics described below. It does not request location, camera,
+  <p>The app uses internet access (for ads, usage statistics, crash reports and push notifications) and the notification permission (to show developer announcements). It does not request location, camera,
   contacts, or storage permissions.</p>
 
   <h2>3. Advertising (Unity LevelPlay)</h2>
@@ -163,6 +164,8 @@ hr{border:0;border-top:1px solid #eee;margin:44px 0}
   <h2>4b. Our own usage statistics (Owlmakers)</h2>
   <p>To check that the app is working in real use, the developer sends <strong>anonymous usage statistics
   (including country and region)</strong> to its own server (<code>api.owlmakers.com</code>, over HTTPS).</p>
+  <p>Installation identifier — A random value generated once on first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where device auto-backup is enabled it may be restored when you reinstall.</p>
+  <p>Device information — the manufacturer, model, Android version (API level), whether the device is an emulator and which store installed the app are sent as well. The advertising ID, phone number, ANDROID_ID, and anything you type, your files or photos are not sent.</p>
   <ul>
     <li>What is sent: app name, version and display language; screen views and button tap types (the same
       values as section 4); whether an ad was tapped (ad format); an "in use" signal; and a

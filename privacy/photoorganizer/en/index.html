@@ -20,7 +20,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </head>
 <body>
   <h1>Photo Organizer Privacy Policy</h1>
-  <p class="meta">Effective date: 11 October 2026 · Publisher: Owlmakers · <a href="../">한국어</a></p>
+  <p class="meta">Effective date: 26 December 2026 · Publisher: Owlmakers · <a href="../">한국어</a></p>
 
   <p>Owlmakers ("the developer") operates <strong>Photo Organizer</strong> ("the app"). The app helps you group and clean up screenshots, burst shots, similar photos, and downloaded images. It is an <strong>on-device app with no accounts and no cloud upload</strong>.</p>
 
@@ -29,7 +29,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
     · <strong>Your photos, thumbnails, filenames, and metadata never leave your device</strong> — all grouping and sorting run locally on your phone.<br>
     · There are no accounts or sign-ups; the developer holds no personal information about you.<br>
     · Moving photos to the trash or deleting them only happens when you confirm via Android's official system dialog.<br>
-    · Ads (Google AdMob) use your Advertising ID, and anonymous analytics/crash reports (Firebase) never include your photos.
+    · Ads (Google AdMob and Unity LevelPlay) use your Advertising ID, and anonymous analytics/crash reports (Firebase) never include your photos.
   </div>
 
   <h2>1. Photos and Media — they never leave your device</h2>
@@ -76,6 +76,18 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
     <li><strong>What is not collected</strong> — no personally identifying information (name, email, phone number) and none of your photos or media files.</li>
     <li><strong>Who processes it</strong> — Google performs the collection and processing; the developer only views aggregated statistics in which individuals are not identifiable. Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
   </ul>
+
+  <h2>Our own usage monitoring (Owl Pulse)</h2>
+  <p>To check that the app works, the release build sends anonymous usage statistics over HTTPS to a server operated by the developer (https://api.owlmakers.com/v1/pulse).</p>
+  <p>Sent: app package name, app name, version and display language; a random session ID created at each launch; an install ID; basic device information (manufacturer, model, Android version, whether it is an emulator, the store it was installed from); code names and results of screen changes and button taps; ad impressions and clicks; session start and end; and a periodic in-use signal. A Firebase App Check token may be attached to confirm the request comes from the genuine app.</p>
+  <p>The install ID is a random value created once on first launch and stored on your device. It is not an account or hardware identifier. It is removed when you uninstall the app or clear its data; where automatic backup is enabled it may be restored on reinstall.</p>
+  <p>Not sent: advertising ID, phone number, ANDROID_ID, anything you type, files or photos. The server derives only country, region and city names from the connection IP address and stores neither the IP address nor coordinates. The purpose is usage analytics; the data is not sold or given to third parties.</p>
+
+  <h2>Other Firebase services</h2>
+  <p>The app uses Firebase Performance Monitoring (app start time and screen rendering performance of release builds, with device and OS information), Firebase Remote Config (to download app settings) and Firebase App Check (Google Play Integrity, to confirm the app is genuine). Google may process a per-installation identifier (Firebase installation ID), device and app information and IP address for these. Privacy: https://firebase.google.com/support/privacy</p>
+
+  <h2>Ad mediation (Unity LevelPlay)</h2>
+  <p>Besides Google AdMob, ads are also served through the mediation service Unity LevelPlay and the ad networks connected to it (such as Unity Ads). The advertising ID, IP address (approximate region), device and app information and ad interactions may be collected and shared to serve and measure ads and prevent fraud. Privacy: https://unity.com/legal/privacy-policy</p>
 
   <h2>5. Children under 14</h2>
   <p>The app is not directed at children under 14 and does not knowingly collect their personal data.</p>

@@ -21,10 +21,10 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <body>
 <p class="meta"><a href="../">한국어</a></p>
 <h1>Privacy Policy — Battery Status</h1>
-<p>Last updated: 2026-11-19</p>
+<p>Last updated: 2026-12-26</p>
 <h2>1. Summary</h2>
 <p><strong>Battery Status has no account and no sign-in.</strong> Your charge history and settings are stored <strong>only on your device</strong>, and the developer cannot see them.
-The app sends data outside the device in only five ways, all described below: <strong>ads</strong>, <strong>Google Analytics for Firebase anonymous usage statistics</strong>, <strong>our own anonymous usage statistics</strong>, <strong>push notification topic subscription</strong>, and <strong>crash reports (Firebase Crashlytics)</strong>. The app does not use location permission.</p>
+The app sends data outside the device in five ways plus other Firebase services (performance, remote config, App Check), all described below: <strong>ads</strong>, <strong>Google Analytics for Firebase anonymous usage statistics</strong>, <strong>our own anonymous usage statistics</strong>, <strong>push notification topic subscription</strong>, and <strong>crash reports (Firebase Crashlytics)</strong>. The app does not use location permission.</p>
 <h2>2. Stored only on your device (not sent anywhere)</h2>
 <table>
 <thead>
@@ -114,6 +114,12 @@ If Google's automatic backup is turned on for your device, app data may be inclu
 </tbody>
 </table>
 <p>The app does not use location, contacts, photos, microphone or camera permissions.</p>
+  <h2>Additional values sent with our own usage statistics (Owl Pulse)</h2>
+  <p>Besides the values listed above, the following are also sent: app package name, basic device information (manufacturer, model, Android version, whether it is an emulator, the store it was installed from), and a Firebase App Check token that confirms the genuine app. Advertising ID, phone number, ANDROID_ID, anything you type, files and photos are not sent, and only the release build sends data.</p>
+
+  <h2>Other Firebase services</h2>
+  <p>The app uses Firebase Performance Monitoring (app start time and screen rendering performance of release builds, with device and OS information), Firebase Remote Config (to download app settings) and Firebase App Check (Google Play Integrity, to confirm the app is genuine). Google may process a per-installation identifier (Firebase installation ID), device and app information and IP address for these. Privacy: https://firebase.google.com/support/privacy</p>
+
 <h2>7. Children</h2>
 <p>The app is not directed to children and does not knowingly collect personal information from children.</p>
 <h2>8. Your choices</h2>

@@ -20,12 +20,12 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </head>
 <body>
   <h1>Privacy Policy — Wipe Free Space Before Selling</h1>
-  <p class="meta">Last updated: October 13, 2026 · <a href="../">한국어</a></p>
+  <p class="meta">Last updated: December 26, 2026 · <a href="../">한국어</a></p>
   <p>Owlmakers explains how Wipe Free Space Before Selling (com.owlmakers.phone_wipe) handles information.</p>
   <div class="callout">
     <strong>Key points</strong><br>
     · The app writes and cleans up its own temporary files on your device. It does not read or directly delete your personal files.<br>
-    · There is no account or sign-in, and no information is sent to a developer-operated server.<br>
+    · There is no account or sign-in. The app sends usage statistics to a server the developer runs (see "Our own usage statistics" below); your personal files are not sent.<br>
     · AdMob advertising and Google Analytics for Firebase communicate with Google. Personal file contents, names and task paths are not sent.<br>
     · Overwriting free space does not guarantee deletion, unrecoverability or security certification and does not replace a factory reset.<br>
   </div>
@@ -39,15 +39,16 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
       <tr><td>Local backup</td><td>A JSON file of settings and summary history only. Active sessions, task paths, temporary files and device-specific measurements are not restored</td></tr>
     </tbody>
   </table>
-  <p>These records are not sent to a developer server. Temporary files are created in app-private storage and cleanup is attempted after completion, stopping or reopening. Cleanup failure blocks new work. System automatic backup is disabled. On Android 29 and later, changes to settings and summary history update phone_wipe_backup.json in Downloads; manual backup creates a dated copy. Android 28 and earlier use a save dialog. Backups are unencrypted JSON and may contain task times, but not personal files or temporary task files. Backups in Downloads can remain after uninstalling the app and must be deleted separately with a file manager. If you move or share a backup through another service, that service’s policy applies.</p>
+  <p>The settings, task information, summary history and backup files above are not sent to a developer server. Temporary files are created in app-private storage and cleanup is attempted after completion, stopping or reopening. Cleanup failure blocks new work. System automatic backup is disabled. On Android 29 and later, changes to settings and summary history update phone_wipe_backup.json in Downloads; manual backup creates a dated copy. Android 28 and earlier use a save dialog. Backups are unencrypted JSON and may contain task times, but not personal files or temporary task files. Backups in Downloads can remain after uninstalling the app and must be deleted separately with a file manager. If you move or share a backup through another service, that service’s policy applies.</p>
   <h2>2. Measurements and permissions</h2>
   <ul>
     <li>Available internal storage, battery level and thermal status are measured locally to determine whether a task can run and show progress. Raw measurements and detailed records are not included in usage statistics.</li>
     <li>Foreground service and notification permissions are used to show an ongoing task. Announcements from the developer are described under "Push notifications" below.</li>
-    <li>Advertising and Google analytics SDKs use internet, network-state and advertising-ID permissions.</li>
+    <li>Internet, network-state and advertising-ID permissions are used by advertising, the Google analytics and crash-report SDKs, our own usage statistics and push notifications.</li>
     <li>The app does not request location, camera, microphone, contacts, account or all-files access. You select a backup to restore through the system file picker.</li>
   </ul>
   <h2>3. Advertising — Google AdMob</h2>
+  <p>Ads are served through Unity LevelPlay mediation, together with the SDKs of the connected ad networks (such as Unity Ads). To serve ads and prevent fraud, these SDKs may collect the advertising ID, IP address, device information, ad interactions and information about apps installed on the device, and share them with ad providers (such as Unity Technologies). The app itself does not read your list of installed apps. Unity privacy policy: https://unity.com/legal/privacy-policy</p>
   <ul>
     <li>Ads appear at the top and as native ads in the exit confirmation. No full-screen ad interrupts writing or cleanup.</li>
     <li>Google SDKs may collect and share IP addresses (including approximate-location estimates), advertising IDs and other device identifiers, advertising/app interactions and diagnostics. Personal file contents and names are not supplied to ads.</li>
@@ -55,6 +56,15 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
     <li>Where required, Google UMP requests advertising consent before the advertising SDK starts. Eligible users can change their choices in the advertising privacy settings.</li>
     <li>Advertising IDs can be deleted/reset and personalization changed in device Settings → Google → Ads.</li>
   </ul>
+  <h2>Our own usage statistics (Owlmakers · Owl Pulse)</h2>
+<p>To analyse how the app is used, it sends usage statistics to a server the developer runs (<code>https://api.owlmakers.com/v1/pulse</code>, HTTPS). Only release builds send them.</p>
+<ul>
+<li>What is sent: app package name (<code>com.owlmakers.phonewipe</code>), app name, version and display language, a random session ID created on each launch, the installation identifier, screen changes, button-tap codes, ad impressions and clicks, session start and end, and a periodic in-use signal, plus fixed names of the write method, phase and result. Personal file contents, file names and task paths are not included.</li>
+<li>Installation identifier — A random value generated once on first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where device auto-backup is enabled it may be restored when you reinstall.</li>
+<li>Device information — the manufacturer, model, Android version (API level), whether the device is an emulator and which store installed the app are sent as well. The advertising ID, phone number, ANDROID_ID, and anything you type, your files or photos are not sent.</li>
+<li>The server derives only the country, region and city name from the connection IP address and stores neither the IP address nor coordinates.</li>
+<li>Raw statistics are kept for one year and are not shared with third parties.</li>
+</ul>
   <h2>Push notifications (Firebase Cloud Messaging)</h2>
   <p>This app uses Google's Firebase Cloud Messaging (FCM) to receive announcements and notices sent by the developer. When you open the app, Google assigns an FCM installation ID (registration token) to this installation; the app does not send or store this value on the developer's servers. The app subscribes to notification topics for the app name and your display language, and Google processes that subscription. A notification goes with the same content to every user of the same app and language and carries no personal data. On Android 13+ the notification permission is requested only when you tap the in-app notice line or the settings row, and you can use every other feature without allowing it. You can turn notifications off at any time in the device's Settings → Apps → Notifications, and you stop receiving them when you uninstall the app.</p>
 
@@ -66,7 +76,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
     <li>Custom events contain screen transitions and fixed write-method names, pass counts and start/result names. They do not contain personal files, file names, backup contents, task paths, task times or detailed byte counts.</li>
     <li>Google may process app-instance IDs, device/app information, sessions, interactions, advertising IDs and IP-based approximate region information automatically. We do not guarantee these data are fully anonymous.</li>
     <li>The developer uses aggregated statistics to understand usage and reliability. Google privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
-    <li>Developer-server monitoring is disabled.</li>
+    <li>Usage statistics sent to the developer's own server are described under "Our own usage statistics".</li>
   </ul>
   <h2>5. Retention and deletion</h2>
   <p>Use the app's history deletion function to delete local summary history. Device Settings → App info → Storage → Clear data, or uninstalling the app, removes local settings, history and temporary files. Exported backups must be deleted separately through your file manager or destination service. Information processed by Google SDKs follows Google policies and advertising/analytics settings. We do not promise that the developer can identify and individually delete a particular user's SDK records.</p>

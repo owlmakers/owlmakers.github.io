@@ -20,7 +20,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </head>
 <body>
   <h1>스탬프샷 개인정보처리방침</h1>
-  <p class="meta">시행일: 2026년 9월 15일 (개정 2026년 9월 15일 — 자체 사용 통계 추가) · 게시자: Owlmakers · <a href="./en/">English</a></p>
+  <p class="meta">시행일: 2026년 12월 26일 · 게시자: Owlmakers · <a href="./en/">English</a></p>
 
   <p>Owlmakers(이하 "개발자")는 <strong>스탬프샷</strong>(이하 "본 앱")을 운영합니다. 본 앱은 사진에 촬영 날짜와
   시각을 새기는 카메라입니다.</p>
@@ -70,7 +70,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
     <tr><th>권한</th><th>언제 요청하나</th><th>허용하지 않으면</th></tr>
     <tr><td>카메라</td><td><strong>무음 모드를 선택할 때만</strong></td><td>화질 우선 모드는 권한 없이 그대로 동작</td></tr>
     <tr><td>위치</td><td>위치·주소 스탬프를 켤 때만</td><td>해당 스탬프 항목만 표시되지 않음</td></tr>
-    <tr><td>인터넷</td><td>광고 표시</td><td>광고만 표시되지 않고 촬영·저장은 정상 동작</td></tr>
+    <tr><td>인터넷</td><td>광고 표시·사용 통계 전송·알림 수신·오류 보고</td><td>광고만 표시되지 않고 촬영·저장은 정상 동작</td></tr>
   </table>
   <p>앱을 처음 켤 때 권한을 미리 요구하지 않습니다. 그 기능을 실제로 쓰는 순간에만 요청합니다.</p>
 
@@ -79,6 +79,12 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 
 <h2>오류 보고 (Firebase Crashlytics)</h2>
 <p>앱이 비정상 종료되거나 오류가 나면 원인을 찾아 고치기 위해 Google 의 Firebase Crashlytics 로 오류 보고를 보냅니다. 보고에는 오류 기록(오류가 난 코드 위치), 기기 모델, OS 버전, 앱 버전, 기기 상태(남은 메모리·저장 공간, 화면 방향), 발생 시각과 설치본마다 무작위로 만들어지는 식별자(Crashlytics 설치 UUID)가 담깁니다. 이름·이메일·전화번호·위치·사진·입력한 내용 등 개인을 알아볼 수 있는 정보는 담기지 않으며, 오류 수정 외의 목적(광고 등)으로 쓰지 않고 다른 회사와 공유하지 않습니다. 정식 출시 빌드에서만 보내며, Google 은 오류 보고를 90일 동안 보관한 뒤 삭제합니다. Google 의 처리 방침: https://firebase.google.com/support/privacy</p>
+
+  <h2>자체 사용 통계(Owl Pulse)에 함께 보내는 값</h2>
+  <p>위에 적은 값 외에 다음도 함께 보냅니다: 앱 패키지명, 기본 기기 정보(제조사·모델명·안드로이드 버전·에뮬레이터 여부·설치 출처 스토어), 정품 앱 확인용 Firebase App Check 토큰. 광고 ID·전화번호·ANDROID_ID·이용자가 입력한 내용·파일·사진은 보내지 않으며, 정식(릴리스) 빌드에서만 보냅니다.</p>
+
+  <h2>그 밖의 Firebase 서비스</h2>
+  <p>Firebase Performance Monitoring(정식 빌드의 앱 시작 시간·화면 렌더 성능, 기기·OS 정보), Firebase Remote Config(앱 설정 값 내려받기), Firebase App Check(Google Play Integrity 로 정품 앱인지 확인)를 사용합니다. 이 과정에서 Google 이 설치별 식별자(Firebase 설치 ID), 기기·앱 정보, IP 주소를 처리할 수 있습니다. 처리 방침: https://firebase.google.com/support/privacy</p>
 
   <h2>4. 아동 개인정보</h2>
   <p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>

@@ -22,7 +22,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <body>
 <h1>개인정보처리방침 — 러닝 페이스</h1>
 <p class="meta"><a href="./en/">English</a></p>
-<p><strong>시행일자</strong>: 2026년 10월 27일<br />
+<p><strong>시행일자</strong>: 2026년 12월 26일<br />
 <strong>앱 이름</strong>: 러닝 페이스</p>
 <p>「러닝 페이스」(이하 "앱")는 이용자의 개인정보를 소중히 다루며, 대한민국의 「개인정보 보호법」과 Google Play 정책을 지킵니다. 이 방침은 앱이 어떤 정보를 처리하고 어디로 보내는지 설명합니다.</p>
 <hr />
@@ -52,7 +52,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <li>디버그(개발용) 빌드는 보내지 않으며, 보내는 것은 출시된 앱뿐입니다.</li>
 <li><strong>대략적인 위치</strong>: 서버가 접속 IP에서 국가·시·도·도시 <strong>이름만</strong> 뽑아 통계에 쓰며, IP 주소 자체와 위경도는 저장하지 않습니다.</li>
 <li><strong>Google AdMob (광고)</strong>: 앱 안 광고(상단 배너, 결과 아래와 목록 사이의 네이티브 광고, 종료 확인 화면의 광고, 목표를 저장한 직후의 전면 광고, 광고를 보고 배너를 숨기는 리워드 광고)를 보여 주기 위해 광고 식별자, IP 주소, 기기 정보, 광고 상호작용 정보가 처리될 수 있습니다. 박자를 재생하는 케이던스 화면 본문에는 광고를 두지 않습니다. 동의가 필요한 지역(EEA·영국 등)에서는 Google UMP 동의 창이 먼저 뜹니다.</li>
-<li><strong>Google Analytics for Firebase (GA4)</strong>: 익명화된 앱 이용 통계(화면 조회, 버튼 누름 코드, 작업 결과)와 기기 모델·OS 버전이 집계됩니다. Firebase SDK(Analytics·Messaging)는 설치별 임의 식별자(Firebase 설치 ID)를 만들 수 있으며, 앱은 푸시 알림을 보내지 않습니다. 입력한 값과 목표 이름은 전송되지 않습니다.</li>
+<li><strong>Google Analytics for Firebase (GA4)</strong>: 익명화된 앱 이용 통계(화면 조회, 버튼 누름 코드, 작업 결과)와 기기 모델·OS 버전이 집계됩니다. Firebase SDK(Analytics·Messaging)는 설치별 임의 식별자(Firebase 설치 ID)를 만들 수 있으며, 개발자가 보내는 공지 알림(푸시)은 «푸시 알림 수신» 항목을 따릅니다. 입력한 값과 목표 이름은 전송되지 않습니다.</li>
 <li><strong>앱 업데이트 확인</strong>: 앱은 Google Play의 업데이트 기능으로 새 버전이 있는지 확인할 수 있으며, 이 과정은 Google Play 서비스가 처리합니다.</li>
 </ol>
 <hr />
@@ -99,6 +99,15 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <li><strong>광고 설정</strong>: 동의가 필요한 지역에서는 [설정] → [광고 개인정보 설정]에서 동의를 바꿀 수 있고, 그 밖의 지역에서는 기기의 Google 광고 설정에서 맞춤 광고를 끌 수 있습니다.</li>
 </ol>
 <hr />
+  <h2>자체 사용 통계(Owl Pulse)에 함께 보내는 값</h2>
+  <p>위에 적은 값 외에 다음도 함께 보냅니다: 앱 패키지명, 기본 기기 정보(제조사·모델명·안드로이드 버전·에뮬레이터 여부·설치 출처 스토어), 정품 앱 확인용 Firebase App Check 토큰. 광고 ID·전화번호·ANDROID_ID·이용자가 입력한 내용·파일·사진은 보내지 않으며, 정식(릴리스) 빌드에서만 보냅니다.</p>
+
+  <h2>그 밖의 Firebase 서비스</h2>
+  <p>Firebase Performance Monitoring(정식 빌드의 앱 시작 시간·화면 렌더 성능, 기기·OS 정보), Firebase Remote Config(앱 설정 값 내려받기), Firebase App Check(Google Play Integrity 로 정품 앱인지 확인)를 사용합니다. 이 과정에서 Google 이 설치별 식별자(Firebase 설치 ID), 기기·앱 정보, IP 주소를 처리할 수 있습니다. 처리 방침: https://firebase.google.com/support/privacy</p>
+
+  <h2>광고 중개 (Unity LevelPlay)</h2>
+  <p>광고에는 Google AdMob 외에 광고 중개 서비스 Unity LevelPlay 와 그에 연결된 광고 네트워크(Unity Ads 등)도 사용합니다. 광고 ID, IP 주소(대략적 지역), 기기·앱 정보, 광고 상호작용이 광고 제공·측정·부정 방지를 위해 수집·공유될 수 있습니다. 처리 방침: https://unity.com/legal/privacy-policy</p>
+
 <h2>6. 어린이</h2>
 <p>앱은 어린이를 주 대상으로 하지 않습니다. 만 13세 미만 이용자의 개인정보를 의도적으로 수집하지 않습니다.</p>
 <h2>7. 방침의 변경</h2>

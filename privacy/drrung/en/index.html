@@ -20,7 +20,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </head>
 <body>
   <h1>Drrung Privacy Policy</h1>
-  <p class="meta">Effective: September 15, 2026 (revised September 15, 2026 — own usage statistics added) · Publisher: Owlmakers · <a href="../">한국어</a></p>
+  <p class="meta">Last updated: December 26, 2026 · Effective: September 15, 2026 (revised September 15, 2026 — own usage statistics added) · Publisher: Owlmakers · <a href="../">한국어</a></p>
 
   <p>Owlmakers ("the developer") operates <strong>Drrung</strong> ("the App"). The App records the sounds you
   make while you sleep and shows them back as a morning sound map. <strong>Recordings are stored only on your
@@ -30,7 +30,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <div class="callout">
     <strong>Summary</strong><br>
     · Recordings <strong>never leave your phone</strong> (no server transmission)<br>
-    · We do <strong>not collect</strong> personally identifiable information (name, email, phone, location)<br>
+    · We do <strong>not collect</strong> personally identifiable information (name, email, phone, precise location)<br>
     · Google AdMob may process your advertising ID to serve ads<br>
     · App usage statistics (which screens you open, etc.) are collected via Google Analytics for Firebase and
       our own server — <strong>your recordings are not included</strong>
@@ -67,14 +67,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
     <tr>
       <td>Our own usage statistics (developer server)</td>
       <td>Collected</td>
-      <td>To check that the App is working in real use, the developer sends <strong>anonymous usage
-          statistics (including country and region)</strong> to its own server
-          (<code>api.owlmakers.com</code>, over HTTPS). What is sent: app name, version and display language;
-          screen views and actions such as starting or finishing a recording; an "in use" signal; and a
-          <strong>random value created fresh on every launch</strong> (never stored, so it identifies neither
-          you nor your device). The server records only the <strong>country, region and city name</strong> of the
-          connection; <strong>IP addresses are not stored</strong>. <strong>Your recordings and their
-          analysis are not included.</strong> Kept for one year, not shared with third parties.</td>
+      <td>To check that the app works properly, it sends usage information to a server operated by the developer (Owl Pulse, <code>https://api.owlmakers.com/v1/pulse</code>, HTTPS). This is turned on only in release builds.<br>· <strong>What is sent</strong>: app package name, app name, version and display language; a random session ID newly created at each launch; the install identifier below; basic device information (manufacturer, model, Android version (API level), whether it is an emulator, the store it was installed from); and events (screen changes, button tap codes, actions such as starting or finishing a recording, ad shown/clicked, session start and end, a periodic signal that the app is in use).<br>· <strong>Install identifier</strong>: a random value created once at the first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where auto-backup is enabled it may be restored when you reinstall.<br>· <strong>Approximate location</strong>: from the connection IP address the server derives only the names of the country, region and city for statistics. It does not store IP addresses or latitude/longitude.<br>· <strong>What is not sent</strong>: the advertising ID, phone number, ANDROID_ID, your recordings or their analysis, your name or email.<br>· The server keeps this data for 1 year and does not provide it to third parties.</td>
     </tr>
   </table>
 

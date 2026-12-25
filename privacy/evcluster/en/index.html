@@ -21,7 +21,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </head>
 <body>
 <h1>Privacy Policy — EV Cluster</h1>
-<p class="meta">Last updated: December 10, 2026 (app name EV Cluster) · <a href="../">한국어</a></p>
+<p class="meta">Last updated: December 26, 2026 (app name EV Cluster) · <a href="../">한국어</a></p>
 <p>Owlmakers explains how "EV Cluster" (com.owlmakers.evcluster) handles information. This is an unofficial third-party app. It is not affiliated with, sponsored by or related to Tesla, Inc. Tesla and related names are trademarks of their owner.</p>
 <div class="callout"><strong>Summary</strong><br>
 · The app talks to your vehicle directly over Bluetooth. Your vehicle identification number (VIN) and the vehicle authentication key stay on your phone and are never sent to a server.<br>
@@ -66,15 +66,15 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </ul>
 <h2>5. Usage statistics</h2>
 <h3>5-1. Google Analytics for Firebase</h3>
-<p>We collect screen changes and feature usage (identification codes of buttons and actions, and success or failure result codes) as statistics. The VIN, the vehicle authentication key, location and vehicle status values are not put into events. Google may process information the SDK collects automatically, such as the app instance ID, device and app information and the approximate region from the IP address, and we do not guarantee that it is fully anonymous. Google's policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-<h3>5-2. Our own usage monitoring (Owlmakers)</h3>
-<p>To check that the app is being used normally, the app sends anonymous usage statistics to our own server (<code>https://api.owlmakers.com/v1/pulse</code>, HTTPS).</p>
+<p>To check that the app works properly, it sends usage information to a server operated by the developer (Owl Pulse, <code>https://api.owlmakers.com/v1/pulse</code>, HTTPS). This is turned on only in release builds.</p>
 <ul>
-<li>What is sent: app name, version and display language; screen changes and button identification codes; a signal that the app is in use; ad-loading times and result codes; a random session value created at each launch; and <strong>a random install ID that is created once and stored on the phone</strong> (used only to follow the same installation across days. It is not linked to a name, account or hardware identifier. A new one is created if you clear the app's data or uninstall. Restoring a backup file may bring the same value back).</li>
-<li>From the connection, the server records only the country, region and city names. It does not store the IP address or latitude and longitude.</li>
-<li>The VIN, vehicle keys, vehicle status values, names and contact details are not sent.</li>
-<li>Data is kept for one year and then deleted automatically by the server. It is not provided to third parties.</li>
+  <li><strong>What is sent</strong>: app package name, app name, version and display language; a random session ID newly created at each launch; the install identifier below; basic device information (manufacturer, model, Android version (API level), whether it is an emulator, the store it was installed from); and events (screen changes, button and action codes, ad-loading times and result codes, ad shown/clicked, session start and end, a periodic signal that the app is in use).</li>
+  <li><strong>Install identifier</strong>: a random value created once at the first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where auto-backup is enabled it may be restored when you reinstall.</li>
+  <li><strong>Approximate location</strong>: from the connection IP address the server derives only the names of the country, region and city for statistics. It does not store IP addresses or latitude/longitude.</li>
+  <li><strong>What is not sent</strong>: the advertising ID, phone number, ANDROID_ID, the VIN, vehicle keys, vehicle status values, your name or contacts.</li>
+  <li>The server keeps this data for 1 year and does not provide it to third parties.</li>
 </ul>
+
 <h2>6. Abnormal-event diagnostics</h2>
 <p>Only when something goes wrong in the communication with your car (stalls, timeouts, unexpected responses, internal errors), the app sends a short diagnostic line describing the situation (error type, numeric codes, internal error location) to the server in 5-2. Normal activity is not sent, and the volume is limited to 30 lines per run and 6 lines per minute. Lines containing a VIN, vehicle name, key or coordinates are not sent. Retention is the same as in 5-2.</p>
 <h2>7. Push notifications (Firebase Cloud Messaging)</h2>

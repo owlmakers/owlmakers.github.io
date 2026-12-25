@@ -20,7 +20,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 </head>
 <body>
   <h1>사진 정리 개인정보처리방침</h1>
-  <p class="meta">시행일: 2026년 10월 11일 · 게시자: Owlmakers · <a href="./en/">English</a></p>
+  <p class="meta">시행일: 2026년 12월 26일 · 게시자: Owlmakers · <a href="./en/">English</a></p>
 
   <p>Owlmakers(이하 "개발자")는 <strong>사진 정리(Photo Organizer)</strong>(이하 "본 앱")를 운영합니다. 본 앱은 기기 내 스크린샷·연사·비슷한 사진·다운로드 이미지를 분류해 정리하는 <strong>로그인·클라우드가 없는 온디바이스 앱</strong>입니다.</p>
 
@@ -53,7 +53,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <p>앱을 삭제하면 위 정보도 함께 삭제됩니다.</p>
 
   <h2>3. 광고 — Unity LevelPlay</h2>
-  <p>본 앱은 무료 제공을 위해 광고 중개 서비스 <strong>Unity LevelPlay</strong>와 광고 네트워크 <strong>Unity Ads</strong>의 광고를 표시합니다.</p>
+  <p>본 앱은 무료 제공을 위해 광고 중개 서비스 <strong>Unity LevelPlay</strong>와 광고 네트워크 <strong>Unity Ads</strong>의 광고를 표시합니다. 일부 지면에는 <strong>Google AdMob</strong> 광고도 사용하며, AdMob 도 광고 ID·IP 주소·기기 정보·광고 상호작용을 처리합니다.</p>
   <ul>
     <li>광고 제공과 부정 노출 방지를 위해 <strong>광고 ID(AAID), 기기 정보, 기기에 설치된 앱 정보</strong> 등이 광고 중개·네트워크 사업자에 의해 수집·처리될 수 있습니다. 앱 자체는 설치된 앱 목록을 읽지 않습니다.</li>
     <li>개발자는 해당 정보를 별도로 수집·보관하지 않습니다.</li>
@@ -76,6 +76,15 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 
 <h2>오류 보고 (Firebase Crashlytics)</h2>
 <p>앱이 비정상 종료되거나 오류가 나면 원인을 찾아 고치기 위해 Google 의 Firebase Crashlytics 로 오류 보고를 보냅니다. 보고에는 오류 기록(오류가 난 코드 위치), 기기 모델, OS 버전, 앱 버전, 기기 상태(남은 메모리·저장 공간, 화면 방향), 발생 시각과 설치본마다 무작위로 만들어지는 식별자(Crashlytics 설치 UUID)가 담깁니다. 이름·이메일·전화번호·위치·사진·입력한 내용 등 개인을 알아볼 수 있는 정보는 담기지 않으며, 오류 수정 외의 목적(광고 등)으로 쓰지 않고 다른 회사와 공유하지 않습니다. 정식 출시 빌드에서만 보내며, Google 은 오류 보고를 90일 동안 보관한 뒤 삭제합니다. Google 의 처리 방침: https://firebase.google.com/support/privacy</p>
+
+  <h2>자체 서비스 사용 현황 모니터링 (Owl Pulse)</h2>
+  <p>앱이 정상적으로 쓰이는지 확인하기 위해, 정식(릴리스) 빌드는 개발자가 직접 운영하는 서버(https://api.owlmakers.com/v1/pulse)로 익명 사용 통계를 HTTPS 로 보냅니다.</p>
+  <p>보내는 값: 앱 패키지명·앱 이름·버전·표시 언어, 실행할 때마다 새로 만드는 무작위 세션 ID, 설치 식별자, 기본 기기 정보(제조사·모델명·안드로이드 버전·에뮬레이터 여부·설치 출처 스토어), 화면 전환·버튼 누름의 코드 이름과 결과, 광고 표시·클릭, 세션 시작·끝, 앱 사용 중 주기 신호. 정품 앱 확인용 Firebase App Check 토큰이 함께 붙을 수 있습니다.</p>
+  <p>설치 식별자는 앱을 설치한 뒤 처음 실행할 때 한 번 만들어 기기에 저장하는 무작위 값입니다. 계정·기기 고유 번호가 아니며, 앱 삭제·앱 데이터 삭제 시 사라지고, 자동 백업이 켜진 앱은 재설치 때 복원될 수 있습니다.</p>
+  <p>보내지 않는 값: 광고 ID, 전화번호, ANDROID_ID, 이용자가 입력한 내용, 파일, 사진. 서버는 접속 IP 에서 국가·시/도·도시 이름만 뽑아 통계에 쓰며 IP 주소와 위경도는 저장하지 않습니다. 목적은 이용 현황 분석이며 제3자에게 팔거나 제공하지 않습니다.</p>
+
+  <h2>그 밖의 Firebase 서비스</h2>
+  <p>Firebase Performance Monitoring(정식 빌드의 앱 시작 시간·화면 렌더 성능, 기기·OS 정보), Firebase Remote Config(앱 설정 값 내려받기), Firebase App Check(Google Play Integrity 로 정품 앱인지 확인)를 사용합니다. 이 과정에서 Google 이 설치별 식별자(Firebase 설치 ID), 기기·앱 정보, IP 주소를 처리할 수 있습니다. 처리 방침: https://firebase.google.com/support/privacy</p>
 
   <h2>5. 만 14세 미만 아동</h2>
   <p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
