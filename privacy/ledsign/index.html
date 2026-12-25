@@ -22,17 +22,17 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <h1>LED 전광판 개인정보처리방침</h1>
   <p class="meta">최종 수정일: 2026년 12월 26일 · 시행일: 2026년 10월 12일 · 게시자: Owlmakers · <a href="./en/">English</a></p>
 
-  <p>Owlmakers(이하 "개발자")는 <strong>LED 전광판(LED Board)</strong>(이하 "본 앱")을 운영합니다. 본 앱은 입력한 문구를 화면 가득 LED 전광판처럼 보여 주는 앱으로, <strong>계정·로그인이 없고 문구와 설정을 기기 안에만 저장</strong>합니다.</p>
+  <p>Owlmakers(이하 "개발자")는 <strong>LED 전광판(LED Board)</strong>(이하 "본 앱")을 운영합니다. 본 앱은 입력한 문구를 화면 가득 LED 전광판처럼 보여 주는 앱으로, <strong>계정·로그인이 없고, 문구와 설정을 개발자에게 전송하지 않습니다</strong>.</p>
 
   <div class="callout">
     <strong>핵심 요약</strong><br>
-    · 사용자가 입력한 <strong>전광판 문구와 저장한 설정은 기기 안에만 저장</strong>되며, 개발자의 서버나 제3자에게 전송하지 않습니다.<br>
+    · 사용자가 입력한 <strong>전광판 문구와 저장한 설정은 기기에 저장</strong>되며, 개발자의 서버나 제3자에게 전송하지 않습니다. 안드로이드 자동 백업이 켜져 있으면 Google 계정 백업에 포함될 수 있습니다.<br>
     · 계정·로그인·회원가입이 없고, 위치·카메라·마이크·연락처 권한을 요청하지 않습니다.<br>
     · 광고(Google AdMob)와 익명 이용 통계(Google Analytics for Firebase, 개발자 자체 서버)는 사용합니다. 전광판 문구는 여기에 포함되지 않습니다.<br>
     · 전체화면 송출 화면에는 광고를 표시하지 않습니다.
   </div>
 
-  <h2>1. 전광판 문구와 설정 — 이 기기를 떠나지 않습니다</h2>
+  <h2>1. 전광판 문구와 설정 — 개발자에게 전송하지 않습니다</h2>
   <ul>
     <li>사용자가 입력한 문구, 글자색·배경색·속도·효과 같은 표시 설정, 저장한 프리셋과 즐겨찾기는 개발자의 서버나 제3자에게 <strong>전송하지 않습니다</strong>.</li>
     <li>전광판 표시와 편집, 프리셋 저장은 모두 <strong>사용자 기기 안에서만</strong> 이루어집니다.</li>
@@ -40,14 +40,14 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   </ul>
 
   <h2>2. 기기에 저장되는 정보</h2>
-  <p>다음 정보는 <strong>사용자 기기 안에만</strong> 저장되며 개발자에게 전송되지 않습니다.</p>
+  <p>다음 정보는 <strong>사용자 기기</strong>에 저장되며 개발자에게 전송되지 않습니다. 안드로이드 자동 백업이 켜져 있으면 앱에 저장된 전광판 문구·프리셋·설정이 이용자의 Google 계정 백업이나 새 기기로 옮기는 데이터에 포함될 수 있습니다. 이 백업은 Google 이 처리하며 개발자는 받거나 볼 수 없습니다. 백업은 기기 설정의 백업 항목에서 끄거나 관리할 수 있습니다.</p>
   <table>
     <thead><tr><th>항목</th><th>내용</th></tr></thead>
     <tbody>
       <tr><td>현재 전광판 설정</td><td>문구, 표시 스타일, 글자색·배경색, 크기·속도·방향, 효과 설정</td></tr>
       <tr><td>저장한 프리셋</td><td>사용자가 저장한 문구·설정과 즐겨찾기 표시</td></tr>
       <tr><td>송출 옵션·앱 설정</td><td>송출 시 최대 밝기 사용 여부, 테마(시스템/라이트/다크), 표시 언어, 첫 안내(온보딩) 확인 여부</td></tr>
-      <tr><td>자동 백업 파일</td><td>위 정보를 담은 <code>led_board_backup.json</code> 파일. 정보가 바뀔 때마다 기기의 <strong>다운로드 폴더</strong>에 저장되며, 앱을 다시 설치했을 때 사용자가 설정 화면에서 직접 골라 복구할 수 있습니다. 이 파일은 기기 안에만 있고 개발자에게 전송되지 않으며, 파일 관리 앱에서 사용자가 직접 삭제할 수 있습니다.</td></tr>
+      <tr><td>자동 백업 파일</td><td>위 정보를 담은 <code>led_board_backup.json</code> 파일. 정보가 바뀔 때마다 기기의 <strong>다운로드 폴더</strong>에 저장되며, 앱을 다시 설치했을 때 사용자가 설정 화면에서 직접 골라 복구할 수 있습니다. 앱은 이 파일을 개발자에게 전송하지 않으며, 파일 관리 앱에서 사용자가 직접 삭제할 수 있습니다.</td></tr>
       <tr><td>공유용 임시 이미지</td><td>공유할 때 만든 전광판 이미지(<code>led_board_share.png</code>)가 앱의 임시 저장 공간에 만들어집니다.</td></tr>
     </tbody>
   </table>
@@ -110,6 +110,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <ul>
     <li>앱 안: 프리셋 화면의 '내 저장 문구 전체 삭제' 또는 프리셋별 삭제</li>
     <li>기기 설정: 앱 정보 → 저장공간 → 데이터 삭제, 또는 앱 제거</li>
+    <li>Google 계정 백업에 있는 사본: 기기 설정의 백업 항목 또는 Google 계정의 백업 관리에서 삭제할 수 있습니다.</li>
     <li>자동 백업 파일(<code>led_board_backup.json</code>): 기기의 다운로드 폴더에서 파일 관리 앱으로 삭제 (앱을 지워도 이 파일은 남을 수 있습니다)</li>
     <li>광고 ID: 기기 설정 → Google → 광고 에서 초기화하거나 삭제할 수 있습니다.</li>
   </ul>
