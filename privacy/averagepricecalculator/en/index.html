@@ -22,22 +22,22 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <h1>Stock Average Calculator Privacy Policy</h1>
   <p class="meta">Effective date: 26 December 2026 · Publisher: Owlmakers · <a href="../">한국어</a></p>
 
-  <p>Owlmakers ("the developer") operates <strong>Stock Average Calculator (평단 계산기)</strong> ("the app"). The app calculates stock, ETF, and crypto average prices, staged split buys, and target share quantities. It is an <strong>on-device calculator app with no accounts and no cloud upload</strong>.</p>
+  <p>Owlmakers ("the developer") operates <strong>Stock Average Calculator (평단 계산기)</strong> ("the app"). The app calculates stock, ETF, and crypto average prices, staged split buys, and target share quantities. It is an <strong>on-device calculator app with no accounts and no sign-in</strong>.</p>
 
   <div class="callout">
     <strong>Summary</strong><br>
-    · <strong>Your entered quantities, buy prices, target prices and currency settings never leave your device</strong> — all calculations and history storage run locally on your phone. The only exception is the optional "Fetch current price" feature, which sends <strong>just the ticker name or code</strong> to the price provider (Upbit / Naver Finance) — see section 2.<br>
+    · <strong>Your entered quantities, buy prices, target prices and currency settings are not sent to our servers</strong> — calculations run on your phone and history is saved on it. If your phone's automatic backup is on, it may be included in your Google account backup (section 3). The only exception is the optional "Fetch current price" feature, which sends <strong>just the ticker name or code</strong> to the price provider (Upbit / Naver Finance) — see section 2.<br>
     · There are no accounts or sign-ups; the developer holds no directly identifying information such as your name or contacts (anonymous usage statistics are described under Owl Pulse).<br>
-    · Local JSON file backup and restore only run when you explicitly export or import a file via your device's file picker or share sheet.<br>
+    · The app automatically updates a backup file on your device whenever history or settings change; you can also create or restore one yourself.<br>
     · Ads (Google AdMob) use your Advertising ID, and anonymous usage analytics (Firebase Analytics) never include your calculation numbers or memos.
   </div>
 
-  <h2>1. Calculation Inputs and Saved History — they never leave your device</h2>
+  <h2>1. Calculation Inputs and Saved History — not sent to our servers</h2>
   <p>The app requires no sensitive device permissions and performs all exact rational arithmetic locally on your device.</p>
   <ul>
-    <li>Your entered quantities, buy prices, target prices and currency settings are <strong>never sent</strong> to the developer's servers or to any third party. Ticker memos are also stored only on your device; the ticker name is used for a price lookup only when you use the optional "Fetch current price" feature (section 2).</li>
-    <li>All average price calculations, split-buy comparisons, target share reverse calculations, and history logs run <strong>100% on your device (on-device)</strong>.</li>
-    <li>JSON file backup and restore operate only when you explicitly initiate an export or import through your device's system file dialog.</li>
+    <li>Your entered quantities, buy prices, target prices and currency settings are <strong>never sent</strong> to the developer's servers or to any third party. Ticker memos are not sent to the developer either; the ticker name is used for a price lookup only when you use the optional "Fetch current price" feature (section 2).</li>
+    <li>All average price calculations, split-buy comparisons, target share reverse calculations, and history logs run <strong>on your device (on-device)</strong>. See section 3 about automatic backup.</li>
+    <li>Whenever history or settings change, the app automatically updates a JSON backup file in your device storage (the Downloads folder on Android). You can also create a backup file or restore from one in Settings. The developer does not receive these files.</li>
   </ul>
 
   <h2>2. Fetching the current price — what is sent to price providers</h2>
@@ -54,7 +54,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <p>The app contacts these services directly; the developer does not receive or store these requests. As with any internet request, the service can see technical connection data such as your IP address, which is handled under that service's own policy. Prices are for reference only, may be delayed, and are not investment advice.</p>
 
   <h2>3. Data stored on your device</h2>
-  <p>The following stays <strong>on your device only</strong> and is never transmitted externally.</p>
+  <p>The following is saved on your device and is not sent to the developer's servers. However, if your phone's <strong>automatic backup</strong> is on, the operating system may include it in your <strong>Google account backup</strong> (iCloud backup on iOS) and restore it when you reinstall the app. You can turn off or manage this in your phone settings.</p>
   <table>
     <thead><tr><th>Item</th><th>Contents</th></tr></thead>
     <tbody>
@@ -62,7 +62,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
       <tr><td>App settings</td><td>Theme (System / Light / Dark), display language, and onboarding completion state</td></tr>
     </tbody>
   </table>
-  <p>Clearing app storage or uninstalling the app deletes this data.</p>
+  <p>Clearing app storage or uninstalling the app deletes the data held inside the app. The backup file in your Downloads folder and any copy in your account backup may remain; you can delete them in your files app and your phone backup settings.</p>
 
   <h2>4. Advertising — Google AdMob</h2>
   <p>The app displays Google AdMob ads to remain free.</p>
@@ -105,7 +105,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <p>The app is not directed at children under 14 and does not knowingly collect their personal data.</p>
 
   <h2>7. Your rights</h2>
-  <p>The app has no accounts and no sign-in, so the developer holds no directly identifying information such as your name or contacts (anonymous usage statistics are described under Owl Pulse). You can delete on-device data at any time using "Clear all history" inside the app, clearing app storage, or uninstalling the app.</p>
+  <p>The app has no accounts and no sign-in, so the developer holds no directly identifying information such as your name or contacts (anonymous usage statistics are described under Owl Pulse). You can delete on-device data at any time using "Clear all history" inside the app, clearing app storage, or uninstalling the app. Remove backup files and account backup copies separately as described in section 3.</p>
 
   <h2>8. Contact &amp; Changes</h2>
   <ul>
