@@ -23,9 +23,9 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <h1>Privacy Policy — Battery Status</h1>
 <p>Last updated: 2026-12-26</p>
 <h2>1. Summary</h2>
-<p><strong>Battery Status has no account and no sign-in.</strong> Your charge history and settings are stored <strong>only on your device</strong>, and the developer cannot see them.
+<p><strong>Battery Status has no account and no sign-in.</strong> Your charge history and settings are stored <strong>on your device and are not sent to the developer's server</strong>, and the developer cannot see them. If Android automatic backup is on, they may be included in your Google account backup.
 The app sends data outside the device in five ways plus other Firebase services (performance, remote config, App Check), all described below: <strong>ads</strong>, <strong>Google Analytics for Firebase anonymous usage statistics</strong>, <strong>our own anonymous usage statistics</strong>, <strong>push notification topic subscription</strong>, and <strong>crash reports (Firebase Crashlytics)</strong>. The app does not use location permission.</p>
-<h2>2. Stored only on your device (not sent anywhere)</h2>
+<h2>2. Stored on your device (not sent to the developer's server)</h2>
 <table>
 <thead>
 <tr>
@@ -53,14 +53,14 @@ The app sends data outside the device in five ways plus other Firebase services 
 </tbody>
 </table>
 <p>Charge history and battery usage samples are <strong>not sent to the developer's server.</strong> Uninstalling the app deletes the values in the app's private storage.
-If Google's automatic backup is turned on for your device, app data may be included in your Google account backup, according to your device and Google settings.</p>
+If Google's automatic backup is turned on for your device, app data may be included in your Google account backup, according to your device and Google settings. With such a backup, charge history, usage samples and settings can come back when you reinstall the app or move to a new device.</p>
 <h3>Backup file</h3>
 <p>The backup in Settings &gt; "Backup and restore" is saved as a <code>.json</code> file in an <strong>app folder under your Downloads folder</strong> (no storage permission needed). It holds only the app's saved settings values; the <strong>install ID</strong> (section 5-2) and any usage-statistics batch that has not been sent yet are not included. The charge history and battery usage sample files (first two rows above) are not included either. You can delete or move the file yourself, and it is not sent to the developer.</p>
 <h2>3. Reading device sensor values</h2>
-<p>The app reads battery level, voltage, current, charge counter, temperature and whether battery protection (charge limit) is on from Android battery information. It shows them on screen, in the notification, the small window and widgets, and <strong>estimates</strong> the decimal %, time to full, health (capacity) and the amounts charged and used. When you turn on the charge display service under "View outside the app", the service reads these values continuously while the phone is charging or the screen is on, and otherwise only when the system announces a battery change. It also learns whether the screen is on (from the system's screen on/off notices) and records the values as the "battery usage samples" above on your device. These values are calculated and stored only on your device and are not sent. The app does not use location.</p>
+<p>The app reads battery level, voltage, current, charge counter, temperature and whether battery protection (charge limit) is on from Android battery information. It shows them on screen, in the notification, the small window and widgets, and <strong>estimates</strong> the decimal %, time to full, health (capacity) and the amounts charged and used. When you turn on the charge display service under "View outside the app", the service reads these values continuously while the phone is charging or the screen is on, and otherwise only when the system announces a battery change. It also learns whether the screen is on (from the system's screen on/off notices) and records the values as the "battery usage samples" above on your device. These values are calculated and stored on your device and are not sent to the developer's server (for Google automatic backup, see section 2). The app does not use location.</p>
 <h2>4. "View outside the app" (works only when you turn it on)</h2>
 <ul>
-<li><strong>Notification and always-on service</strong>: When you turn on the charge display service, a foreground service (special use) receives charger connect/disconnect and screen on/off events, calculates while the phone is charging or the screen is on, and shows the charge % in the notification. It does not start on its own after the device restarts.</li>
+<li><strong>Notification and always-on service</strong>: When you turn on the charge display service, a foreground service (special use) receives charger connect/disconnect and screen on/off events, calculates while the phone is charging or the screen is on, and shows the charge % in the notification. If you left the service on, it starts again after the device restarts or the app is updated (depending on the device's battery saving settings, it may start only when you open the app).</li>
 <li><strong>Small window over other apps</strong>: Shown only if you allow "Display over other apps" in system settings. The app does not read or collect what other apps show on screen.</li>
 <li><strong>Open app when charger is connected</strong>: Only if you turn it on in Settings and allow "Display over other apps", the app is brought to the screen the moment a charger is connected.</li>
 <li><strong>Home screen widgets and target % alert</strong>: Show the charge % and notify you once when your chosen % is reached.</li>
