@@ -21,7 +21,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <body>
   <h1>Privacy Policy — Wipe Free Space Before Selling</h1>
   <p class="meta">Last updated: December 26, 2026 · <a href="../">한국어</a></p>
-  <p>Owlmakers explains how Wipe Free Space Before Selling (com.owlmakers.phone_wipe) handles information.</p>
+  <p>Owlmakers explains how Wipe Free Space Before Selling (com.owlmakers.phonewipe) handles information.</p>
   <div class="callout">
     <strong>Key points</strong><br>
     · The app writes and cleans up its own temporary files on your device. It does not read or directly delete your personal files.<br>
@@ -43,14 +43,15 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <h2>2. Measurements and permissions</h2>
   <ul>
     <li>Available internal storage, battery level and thermal status are measured locally to determine whether a task can run and show progress. Raw measurements and detailed records are not included in usage statistics.</li>
-    <li>Foreground service and notification permissions are used to show an ongoing task. Announcements from the developer are described under "Push notifications" below.</li>
+    <li>Foreground service and notification permissions are used to show an ongoing task. They are also used for a reminder when you have not opened the app for a few days (see "Reminders to reopen the app" below). Announcements from the developer are described under "Push notifications" below.</li>
     <li>Internet, network-state and advertising-ID permissions are used by advertising, the Google analytics and crash-report SDKs, our own usage statistics and push notifications.</li>
+    <li>The boot-completed permission (RECEIVE_BOOT_COMPLETED) restores scheduled reminders after the phone restarts.</li>
     <li>The app does not request location, camera, microphone, contacts, account or all-files access. You select a backup to restore through the system file picker.</li>
   </ul>
   <h2>3. Advertising — Google AdMob</h2>
   <p>Ads are served through Unity LevelPlay mediation, together with the SDKs of the connected ad networks (such as Unity Ads). To serve ads and prevent fraud, these SDKs may collect the advertising ID, IP address, device information, ad interactions and information about apps installed on the device, and share them with ad providers (such as Unity Technologies). The app itself does not read your list of installed apps. Unity privacy policy: https://unity.com/legal/privacy-policy</p>
   <ul>
-    <li>Ads appear at the top and as native ads in the exit confirmation. No full-screen ad interrupts writing or cleanup.</li>
+    <li>Banner ads appear at the top, with banner and large rectangle ads within the home, overwrite, history, settings and help screens, and an ad in the exit confirmation. Full-screen ads may appear only after a user-initiated action completes, including free-space wiping; they are not shown during writing or cleanup.</li>
     <li>Google SDKs may collect and share IP addresses (including approximate-location estimates), advertising IDs and other device identifiers, advertising/app interactions and diagnostics. Personal file contents and names are not supplied to ads.</li>
     <li>Advertising data policy: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></li>
     <li>Where required, Google UMP requests advertising consent before the advertising SDK starts. Eligible users can change their choices in the advertising privacy settings.</li>
@@ -65,6 +66,8 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <li>The server derives only the country, region and city name from the connection IP address and stores neither the IP address nor coordinates.</li>
 <li>Raw statistics are kept for one year and are not shared with third parties.</li>
 </ul>
+  <h2>Reminders to reopen the app (scheduled on your device)</h2>
+  <p>Each time you launch the app, earlier reminders are cancelled and two new ones are scheduled: 3 days and 7 days after that last launch (around 5 pm phone time; a Sunday moves to the next day). Each is a short "Try opening the app" notification. After the 7-day one, nothing more is sent until you open the app again. The days are counted and the reminders are scheduled on your phone; they are not sent by a server, and no personal information is sent to a server to deliver them. Usage records about them (scheduled, tapped or skipped, as fixed names and which reminder) are included in our own usage statistics described below. They appear only if notification permission is granted, and some installs get none so that we can compare the effect. You can turn them off in your device's Settings → Apps → Notifications.</p>
   <h2>Push notifications (Firebase Cloud Messaging)</h2>
   <p>This app uses Google's Firebase Cloud Messaging (FCM) to receive announcements and notices sent by the developer. When you open the app, Google assigns an FCM installation ID (registration token) to this installation; the app does not send or store this value on the developer's servers. The app subscribes to notification topics for the app name and your display language, and Google processes that subscription. A notification goes with the same content to every user of the same app and language and carries no personal data. On Android 13+ the notification permission is requested through the Android system dialog. The app may ask after you agree in the explanation window shown after the introduction or on a later launch, and when you tap the in-app notification notice line or settings row. You can use every other feature without allowing it. You can turn notifications off at any time in the device's Settings → Apps → Notifications, and you stop receiving them when you uninstall the app.</p>
 
