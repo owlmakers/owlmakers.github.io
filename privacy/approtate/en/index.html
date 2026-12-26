@@ -32,7 +32,8 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
 <tr><td>Package names and order of the apps you picked, saved sets</td><td>So the next launch continues with the same setup</td></tr>
 <tr><td>Interval and automation settings (Bluetooth device, screen-off, reset on interruption)</td><td>To keep the behaviour you chose</td></tr>
 <tr><td>Theme and language choice, whether you have seen the introduction</td><td>For display</td></tr></table>
-  <p>These values live in Android&#x27;s app-private storage and are <strong>deleted when you uninstall the app</strong>.</p>
+  <p>These values live in Android&#x27;s app-private storage and are deleted from the device when you uninstall the app. Two copies may exist, however.</p>
+  <ul><li><strong>Backup file</strong> — whenever your settings change, the app writes a backup file (JSON with the values above) to the device's shared Downloads folder (on Android 8–9, to the location you chose with “Back up to a file now”), and you can also create one in Settings. The file stays on the device and the app does not send it anywhere. Because it is in a shared folder it remains after uninstall until you delete it, and apps or file managers with file access can see it. When you restore, the app reads only the one file you pick.</li><li><strong>Android auto backup</strong> — if auto backup is on, the values above may be included in your Google account backup and restored when you reinstall the app or move to a new device. Android (Google) handles that backup and the operator cannot see it. Internal values such as the installation identifier below are not included. You can turn it off or delete it in your device settings under Google → Backup.</li></ul>
   <h2>3. List of installed apps</h2>
   <p>So that you can choose which apps to rotate, the app queries the <strong>list of apps that appear in your launcher</strong>. The full list of unselected installed apps is used only to show you the choices on the device and is <strong>never transmitted</strong>. Only the <strong>package names of the apps you select</strong> for rotation, sets, or app-list edits are sent as anonymous usage statistics as described in sections 5 and 5b.</p>
   <h2>4. Ads (Google AdMob)</h2>
@@ -49,7 +50,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <h2>5b. Our own usage statistics (Owlmakers)</h2>
   <p>To check that the app is working in real use, the developer sends <strong>anonymous usage statistics
   (including country and region)</strong> to its own server (<code>api.owlmakers.com</code>, over HTTPS).</p>
-  <p>Installation identifier — A random value generated once on first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data; where device auto-backup is enabled it may be restored when you reinstall.</p>
+  <p>Installation identifier — A random value generated once on first launch after installation and stored on the device. It is used only to count the same installation across days and is not linked to your name, account or any hardware identifier. It is removed when you uninstall the app or clear its data, and it is not included in Android auto backup, so a reinstall creates a new value.</p>
   <p>Device information — the manufacturer, model, Android version (API level), whether the device is an emulator and which store installed the app are sent as well. The advertising ID, phone number, ANDROID_ID, and anything you type, your files or photos are not sent.</p>
   <ul>
     <li>What is sent: app name, version and display language; screen views and button tap types; the same action and selected app package name statistics as section 5; an "in use" signal; and a <strong>random value created fresh on every launch</strong>
@@ -76,7 +77,7 @@ footer{margin-top:40px;border-top:1px solid #eee;padding-top:16px;color:#888;fon
   <h2>7. Children</h2>
   <p>This app is not directed at children and does not knowingly collect personal information from them.</p>
   <h2>8. Your choices</h2>
-  <ul><li>Uninstalling the app deletes every setting stored on the device.</li><li>Personalised ads can be turned off and the advertising ID reset in your device settings.</li><li>The optional permissions (usage access, Bluetooth) can be declined without affecting the</li></ul>
+  <ul><li>Uninstalling the app deletes every setting in the app&#x27;s storage on the device (delete backup files in Downloads yourself; a copy in your Google account backup follows Google&#x27;s backup settings).</li><li>Personalised ads can be turned off and the advertising ID reset in your device settings.</li><li>The optional permissions (usage access, Bluetooth) can be declined without affecting the</li></ul>
   <p>app&#x27;s core behaviour.</p>
   <h2>9. Changes</h2>
   <p>If this policy changes, this page and the &quot;last updated&quot; date above will be updated.</p>
